@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinpoint Session</title>
+<meta name="description" content="Pinpoint: one 90-minute session with Ksenia Pletner to find your exact place on the map of the soul's path.">
+<link rel="canonical" href="https://darkbloommethod.com/pinpoint/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkbloommethod.com/pinpoint/">
+<meta property="og:title" content="Pinpoint · Every map needs a dot that says you are here">
+<meta property="og:description" content="One 90-minute session with Ksenia Pletner to find your exact place on the map of the soul's path.">
+<meta property="og:image" content="https://darkbloommethod.com/pinpoint/web/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: quiet, exact, in Ksenia's own lines from the map. Not coaching talk.
+   IDEA: the map from the book, with one dot that says "you are here".
+   PICTURE: the ten places as a line across the first screen; the visitor picks hers and it lights up.
+   COLOUR and TYPE: the book's near-black, bone and antique gold, wine for depth; Bricolage Grotesque 800 + Inter.
+   LAYOUT: hero with the map line; what you leave with; one session card; how it goes; author; questions; closing line. */
+:root{
+  --ink:#0B0B0C; --deep:#121011; --bone:#EDE6DA; --ash:#B4B6B5; --muted:#8f877d; --line:#3A3532;
+  --gold:#B8915C; --wine:#4E1F27; --rose:#C98A8F;
+  --display:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;
+  --body:'Inter',Arial,sans-serif;
+  --gut:clamp(20px,5vw,72px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ink);color:var(--bone);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--gold)}a:hover{color:var(--bone)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%}
+h1,h2,h3{text-wrap:balance}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{margin:0 0 18px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.h2{margin:0 0 22px;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.03em}
+.gold{color:var(--gold)}
+.hi{color:var(--bone)}
+.lede{margin:0;font-size:19px;line-height:1.65;color:var(--ash);max-width:62ch}
+section{padding-block:clamp(72px,9vw,112px)}
+.rule-top{border-top:1px solid var(--line)}
+
+/* header */
+.hdr .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ash)}
+.hdr b{color:var(--gold);font-weight:600}
+.hdr a{text-decoration:none}
+
+/* hero */
+.hero{position:relative;padding-block:24px 0;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(web/darkness.jpg) center top/cover no-repeat;opacity:.55}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2) 0%,rgba(11,11,12,.55) 55%,var(--ink) 100%)}
+.hero .wrap{position:relative}
+.hero-copy{padding-block:clamp(40px,7vw,96px) 40px;max-width:900px}
+.h1{margin:0 0 26px;font-family:var(--display);font-weight:800;font-size:clamp(60px,9vw,136px);line-height:.9;letter-spacing:-.04em}
+.h1 span{display:block}
+.sub{margin:0 0 18px;font-family:var(--display);font-weight:800;font-size:clamp(22px,2.4vw,32px);line-height:1.2;text-transform:uppercase;letter-spacing:.02em;max-width:30ch}
+.hero-copy p.t{margin:0;font-size:19px;line-height:1.7;color:var(--ash);max-width:56ch}
+
+/* the plate: ten places */
+.plate{position:relative;margin-top:8px;padding:28px 0 40px}
+.plate-label{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.track{position:relative;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0}
+.track::before{content:"";position:absolute;left:5%;right:5%;top:22px;height:1px;background:linear-gradient(90deg,var(--line),var(--gold) 50%,var(--line))}
+.pl{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 2px;background:none;border:0;color:var(--ash);font:inherit;cursor:pointer;min-height:44px}
+.pl .dot{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);border:1px solid var(--line);font-family:var(--display);font-weight:800;font-size:15px;color:var(--muted);transition:background .3s,border-color .3s,color .3s,box-shadow .4s}
+.pl .nm{font-family:var(--display);font-weight:600;font-size:13px;line-height:1.15;text-align:center;text-transform:uppercase;letter-spacing:.04em}
+.pl .iw{font-size:12px;color:var(--gold)}
+.pl:hover .dot{border-color:var(--gold);color:var(--bone)}
+.pl[aria-pressed=true] .dot{background:var(--gold);border-color:var(--gold);color:var(--ink);box-shadow:0 0 0 8px rgba(184,145,92,.16),0 0 36px 6px rgba(184,145,92,.35)}
+.pl[aria-pressed=true] .nm{color:var(--bone)}
+.mapart{position:relative;margin:0 0 30px;aspect-ratio:1774/887;overflow:hidden;background:#0d1730}
+.mapart img{width:100%;height:100%;object-fit:cover;transform-origin:30% 40%;animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.05)}}
+.pin{position:absolute;left:23%;top:20%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(11,11,12,.55),0 0 22px 6px rgba(232,190,120,.65);transition:left 1.1s cubic-bezier(.6,.05,.25,1),top 1.1s cubic-bezier(.6,.05,.25,1);animation:drop .8s cubic-bezier(.2,1.4,.4,1) .4s both}
+.pin::before,.pin::after{content:"";position:absolute;inset:-3px;border:1.5px solid var(--gold);border-radius:50%;animation:ripple 2.6s ease-out infinite}
+.pin::after{animation-delay:1.3s}
+@keyframes ripple{from{transform:scale(1);opacity:.9}to{transform:scale(5);opacity:0}}
+@keyframes drop{from{transform:translateY(-40px) scale(.2);opacity:0}to{transform:none;opacity:1}}
+.pin b{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.22em;color:var(--bone);text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.pin.r b{left:auto;right:-6px;transform:none}
+.pin.l b{left:-6px;transform:none}
+@media (max-width:760px){.pin{width:11px;height:11px;margin:-5.5px 0 0 -5.5px}.pin b{font-size:9px;bottom:18px}}
+@media (prefers-reduced-motion:reduce){.mapart img,.pin,.pin::before,.pin::after{animation:none!important}}
+.readout{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;padding:26px 28px;background:rgba(28,26,25,.78);border-top:3px solid var(--gold);backdrop-filter:blur(6px)}
+.readout h3{margin:0 0 8px;font-family:var(--display);font-weight:800;font-size:26px;line-height:1.05;text-transform:uppercase}
+.readout h3 small{display:block;margin-top:10px;font-family:var(--body);font-weight:500;font-size:13px;letter-spacing:.12em;color:var(--gold);white-space:nowrap}
+.readout p{margin:0;color:var(--ash);font-size:16px;line-height:1.65;max-width:70ch}
+.readout p.k{margin-top:10px;color:var(--bone)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:0 24px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s,box-shadow .4s;white-space:nowrap}
+.btn:hover,.btn:focus-visible{background:var(--bone);border-color:var(--bone);color:var(--ink);box-shadow:0 0 28px 2px rgba(184,145,92,.4)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+/* outcome */
+.outcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.quote{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em}
+.quote .gold{display:block}
+.rings{position:relative;margin:36px 0 0;max-width:560px}
+.rings img{width:100%;height:auto}
+.flame{position:absolute;left:62.6%;top:33.4%;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.55) 0%,rgba(255,170,80,.18) 35%,rgba(255,160,70,0) 70%);mix-blend-mode:screen;animation:flicker 3.2s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:.75;transform:scale(1)}30%{opacity:1;transform:scale(1.12)}55%{opacity:.82;transform:scale(.96)}75%{opacity:.95;transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.flame{animation:none}}
+.col{display:flex;flex-direction:column;gap:16px;font-size:17px;line-height:1.7;color:var(--ash)}
+.col p{margin:0}
+
+/* six layers */
+.layers{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.layers li{background:var(--ink);padding:30px 28px 32px;display:flex;flex-direction:column;gap:12px}
+.layers li.deep{background:linear-gradient(180deg,rgba(78,31,39,.55),rgba(78,31,39,.25))}
+.layers .n{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--gold)}
+.layers h3{margin:0;font-family:var(--display);font-weight:800;font-size:20px;line-height:1.15;text-transform:uppercase}
+.layers p{margin:0;font-size:15px;line-height:1.65;color:var(--ash)}
+.layers .in{margin-top:auto;padding-top:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.layers .in b{color:var(--gold);font-weight:500}
+
+/* formats */
+.formats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px}
+.fmt{display:flex;flex-direction:column;gap:18px;padding:36px 32px;background:rgba(28,26,25,.6);border-top:3px solid var(--line)}
+.fmt.feat{border-top-color:var(--gold);background:rgba(78,31,39,.45)}
+.fmt h3{margin:0;font-family:var(--display);font-weight:800;font-size:28px;line-height:1;text-transform:uppercase}
+.price{margin:0;font-family:var(--display);font-weight:800;font-size:56px;line-height:1;white-space:nowrap}
+.price small{display:block;margin-top:10px;font-family:var(--body);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:normal}
+.fmt ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.6;color:var(--ash);flex:1}
+.fmt li{position:relative;padding-left:20px}
+.fmt li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.fmt li b{color:var(--bone);font-weight:500}
+.fmt .btn{width:100%}
+.contact-line{margin:18px 0 0;font-size:14px;color:var(--muted)}
+.contact-line span{color:var(--gold);user-select:all}
+
+/* steps */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps li{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:22px}
+.steps .n{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--gold)}
+.steps h3{margin:0;font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;line-height:1.1}
+.steps p{margin:0;color:var(--ash);font-size:16px;line-height:1.65}
+
+/* author */
+.author{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.author figure{margin:0;aspect-ratio:1/1;overflow:hidden;max-width:420px}
+.author figure img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.mark{display:flex;align-items:center;gap:20px;margin-top:10px}
+.mark img{width:84px;height:84px;flex:none}
+.mark b{font-family:var(--display);font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--bone)}
+.mark span{display:block;margin-top:6px;font-family:var(--display);font-weight:500;font-size:12px;letter-spacing:.5em;color:var(--gold)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:600;font-size:20px;line-height:1.3;color:var(--bone)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;color:var(--gold)}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:12px 0 0;max-width:62ch;font-size:16px;line-height:1.7;color:var(--ash)}
+
+/* closing */
+.close{position:relative;overflow:hidden;text-align:center}
+.close-bg{position:absolute;inset:0;background:url(web/protea.jpg) center 35%/cover no-repeat;opacity:.35}
+.close-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0%,rgba(11,11,12,.55) 40%,rgba(11,11,12,.7) 100%)}
+.close .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px}
+.close .h2{max-width:18ch;margin:0}
+.close-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:28px 40px;font-size:13px;color:var(--muted)}
+footer p{margin:0;max-width:80ch}
+
+@media (max-width:1000px){
+  .layers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .track{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}
+  .track::before{display:none}
+}
+@media (max-width:760px){
+  .outcome,.formats,.author,.faq,.steps{grid-template-columns:minmax(0,1fr);gap:36px}
+  .layers{grid-template-columns:minmax(0,1fr)}
+  .readout{grid-template-columns:minmax(0,1fr);padding:22px 20px}
+  .readout .btn{width:100%}
+  .pl .nm{font-size:9.5px;letter-spacing:0}
+  .pl .iw{display:none}
+  .hdr .wrap span:last-child{display:none}
+  .fmt{padding:28px 22px}
+  .price{font-size:48px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.three{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.three li{background:var(--ink);padding:32px 28px 34px;display:flex;flex-direction:column;gap:12px}
+.three .n{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--gold)}
+.three h3{margin:0;font-family:var(--display);font-weight:800;font-size:24px;line-height:1.1;text-transform:uppercase}
+.three p{margin:0;font-size:16px;line-height:1.7;color:var(--ash)}
+.one{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:44px;padding:40px;background:rgba(78,31,39,.45);border-top:3px solid var(--gold)}
+.one h3{margin:0 0 14px;font-family:var(--display);font-weight:800;font-size:30px;line-height:1;text-transform:uppercase}
+.one .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0;padding:0;list-style:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.one .buy{display:flex;flex-direction:column;gap:14px}
+.one .btn{width:100%}
+.card-mark{width:clamp(120px,14vw,168px);height:auto;margin:0 0 24px;filter:drop-shadow(0 0 26px rgba(184,145,92,.4));animation:glow 6s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 18px rgba(184,145,92,.3))}50%{filter:drop-shadow(0 0 34px rgba(184,145,92,.6))}}
+@media (prefers-reduced-motion:reduce){.card-mark{animation:none}}
+.dotline{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(184,145,92,.18);margin-right:12px;vertical-align:2px}
+.three.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){.three,.three.four,.one{grid-template-columns:minmax(0,1fr)}.one{padding:28px 22px;gap:28px}}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <span><b>Dark Bloom</b> Method</span>
+    <span>A session with Ksenia Pletner</span>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:0">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Pinpoint session</p>
+      <h1 class="h1"><span>Every map needs</span><span>a dot that says</span><span class="gold">you are here</span></h1>
+      <p class="sub">Pinpoint is one session to find yours.</p>
+      <p class="t">Where you are, why this is happening, and <span class="hi">what your best next move is.</span></p>
+    </div>
+
+    <div class="plate" aria-label="The map of the soul's path">
+      <div class="plate-label"><span>The map of the soul's path</span><span>Where are you standing now?</span></div>
+      <figure class="mapart"><img src="web/map.jpg" alt="Oil painting: a snow mountain and its reflection in still water on the left, a shore of red proteas and pines in warm light on the right"><span class="pin" id="pin" aria-hidden="true"><b>YOU ARE HERE</b></span></figure>
+      <div class="track" id="track" role="group" aria-label="Choose the place where you think you stand"></div>
+      <div class="readout" aria-live="polite">
+        <div>
+          <h3 id="r-title"></h3>
+          <p id="r-text"></p>
+          <p class="k">The map shows the land. Pinpoint finds your dot on it.</p>
+        </div>
+        <a class="btn" href="#book">Book a Pinpoint</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <p class="eyebrow">Who comes to Pinpoint</p>
+    <h2 class="h2">People call it many names. <span class="gold">None of them quite fits.</span></h2>
+    <ul class="three">
+      <li><h3>Midlife crisis</h3><p>Everything you built still stands, and you no longer know why you built it.</p></li>
+      <li><h3>Burnout</h3><p>You did everything right and ran out of yourself. Rest helps for a week.</p></li>
+      <li><h3>“I'm not there”</h3><p>Every box ticked, another summit tried, the same view from the top.</p></li>
+      <li><h3>Stuck in the dark</h3><p>The old life has come apart, and the new one won't take shape.</p></li>
+      <li><h3>Can't get going on the other side</h3><p>You know what's yours, but you can't hold your course. You keep starting over.</p></li>
+      <li><h3>Years of healing</h3><p>Retreats, practices, ten years in therapy. A lot has opened, and still you ask: where has all of it brought me?</p></li>
+    </ul>
+    <p class="lede" style="margin-top:32px;color:var(--bone)">Whatever you call it, it's a place on the map. Pinpoint finds which one.</p>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap outcome">
+    <div>
+      <p class="quote">Find where you are.<span class="gold">Then find your way.</span></p>
+    </div>
+    <div class="col">
+      <p class="eyebrow" style="margin:0">Why your own place is hard to read</p>
+      <p>The map is simple. A life on it rarely is. A few things blur the reading:</p>
+      <p><span class="hi">Claiming the shore early.</span> The dream of the other shore wants to come true today, so you call yourself there before you've crossed. And that keeps you stuck longer.</p>
+      <p><span class="hi">The loop.</span> You move forward, touch the dark, pull back as if from a hot stove, and return to the place that holds you most. For many people it's the summit: the self the world applauds loudest has the strongest pull. The same story, again and again, in new scenery.</p>
+      <p><span class="hi">Tails.</span> A place you rushed through keeps holding you. It's hard to leave the dark while your worth still hangs on rank and height. It's hard to stay in the Bloom while part of you still wants it all to come easy.</p>
+      <p class="hi">Pinpoint reads all of it: not only where your dot is, but what pulls on it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <p class="eyebrow">What you leave with</p>
+    <h2 class="h2">Your dot, <span class="gold">and everything around it.</span></h2>
+    <ol class="three four">
+      <li><span class="n">01</span><h3>Where you are</h3><p>Your place on the map, and where inside it: arriving, deep in the middle, or already crossing into the next.</p></li>
+      <li><span class="n">02</span><h3>What pulls on you</h3><p>Your loop, your tails: what holds you back or keeps bringing you round to the same place.</p></li>
+      <li><span class="n">03</span><h3>What you've already crossed</h3><p>What you've lived through and made your own, named in plain words. Your story of strength.</p></li>
+      <li><span class="n">04</span><h3>Your best next move</h3><p>Not a plan for your whole life. One move, the one this place is asking for.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rule-top" id="book">
+  <div class="wrap">
+    <p class="eyebrow">The session</p>
+    <h2 class="h2">Pinpoint</h2>
+    <div class="one">
+      <div>
+        <h3><span class="dotline" aria-hidden="true"></span>You are here</h3>
+        <p class="lede" style="font-size:17px">One meeting, with me, on Zoom. You bring the situation you're in. I read where it puts you on the map, and tell you what I see.</p>
+        <ul class="facts"><li>90 minutes</li><li>Online</li><li>One session</li></ul>
+      </div>
+      <div class="buy">
+        <p class="price">$300</p>
+        <a class="btn" data-book="pinpoint" href="#contact">Book a Pinpoint</a>
+        <p class="contact-line" style="margin:0">If you go on to longer work with me within 14 days, your $300 counts toward it.</p>
+        <p class="contact-line" id="contact" style="margin:0">Or write to me: <span>ksenia@darkbloommethod.com</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <p class="eyebrow">How it goes</p>
+    <h2 class="h2">Three steps</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><h3>Book a time</h3><p>Pick a slot and pay when you book. You'll get a Zoom link by email.</p></li>
+      <li><span class="n">02</span><h3>Come as you are</h3><p>No tests to fill in, nothing to prepare. Give yourself the full 90 minutes and a room where no one will walk in.</p></li>
+      <li><span class="n">03</span><h3>Leave with your dot</h3><p>Where you are, what pulls on you, what you've crossed, and the next move. The walking is yours.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap author">
+    <figure><img src="web/author.jpg" alt="Ksenia Pletner, black-and-white portrait in profile"></figure>
+    <div class="col">
+      <p class="eyebrow" style="margin:0">Who reads the map with you</p>
+      <h2 class="h2" style="margin:0">Ksenia Pletner</h2>
+      <p>Trained in clinical psychology and certified in Clean Language and Symbolic Modelling. A decade on the corporate summit, at IBM and Microsoft, where alongside the job she built a coaching practice and a speaking career, helping people leave the paved road for their own path and sing their own song. Creator of the Dark Bloom Method, which brings together depth psychology, personal mythology and the language of metaphor.</p>
+      <p class="hi">Four years ago she crossed to another shore of her own, from Moscow to California. She is writing the book <i>To the Other Shore</i> from there.</p>
+      <div class="mark" role="img" aria-label="Dark Bloom Method"><img src="web/logo-mark.png" alt=""><div aria-hidden="true"><b>DARK BLOOM</b><span>METHOD</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap faq">
+    <h2 class="h2">Before you book</h2>
+    <div>
+      <details><summary>Do I need to read the map first?</summary><p>No. If you have, you'll recognize the places. If you haven't, you can get it free at totheothershorebook.com, or just come, and I'll show you where you are on it.</p></details>
+      <details><summary>What if I think I'm between two places?</summary><p>You probably are. Many people stand between two places at once. Finding where exactly, between which two, is the work of the session.</p></details>
+      <details><summary>Is this therapy or coaching?</summary><p>No. Pinpoint is a reading of where you are, not treatment and not ongoing accompaniment. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
+      <details><summary>What if I want to go further after Pinpoint?</summary><p>Then we talk about it at the end of the session. If you go on to longer work with me within 14 days, the $300 you paid for Pinpoint counts toward it.</p></details>
+      <details><summary>How is this different from a natal chart or a personality type?</summary><p>Pinpoint doesn't replace them. A chart or a type speaks about who you are; Pinpoint reads where you are on the path right now, and what moves next.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="close-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2">The map shows the land. <span class="gold">The walking is yours.</span></h2>
+    <div class="close-ctas">
+      <a class="btn" data-book="pinpoint" href="#contact">Book a Pinpoint · $300</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kseniia Pletner · Dark Bloom Method · ksenia@darkbloommethod.com</span>
+    <p>Pinpoint is not therapy, counseling or medical care, and does not diagnose or treat any condition.</p>
+  </div>
+</footer>
+
+<script>
+{
+  /* ===== Booking link: paste your Calendly / Stripe link here ===== */
+  const BOOK = { pinpoint:'' };
+  /* Empty = the button opens an email to Ksenia for now. */
+  document.querySelectorAll('[data-book]').forEach(a => {
+    const u = BOOK[a.dataset.book];
+    if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.href = 'mailto:ksenia@darkbloommethod.com?subject=' + encodeURIComponent('Pinpoint session'); }
+  });
+
+  const places = [
+    ['The Village','I belong','Life on a road laid down by others: family, school, society. You do what is expected of you.'],
+    ['The Threshold','I am','The first attempt to step off the default script, and to dream of a life no one planned for you.'],
+    ['The Foothills','I want','Desires wake up. But what to want has already been written for you, now by culture, and you take its wants for your own.'],
+    ['The Summit','I can','You succeed, people applaud. But the higher you climb, the emptier and colder it gets inside.'],
+    ['The Edge','I trust','What carried you to the top becomes your cage. You can take the leap yourself, or wait until life pushes you off.'],
+    ['The Darkness','I embrace','The old shape of your life comes apart. You meet what you cut off to fit in, and stop fighting it.'],
+    ['The Bloom','I share','A soul-led life begins: what you do on the outside finally matches who you are inside.'],
+    ['The Lookout','I guide','From here you see the whole path, and you can help others across it.'],
+    ['The Horizon','I pass on','You learn to hold opposites at once. What remains is what you leave behind.'],
+    ['The Beyond','[ there is no I ]','Past the horizon and past this life.']
+  ];
+  const spots = [[3,53],[6,46],[13,31],[23.1,20.5],[36,32],[56,56.5],[69,54],[80,47],[90,38],[94,17]];
+  const pin = document.getElementById('pin');
+  const track = document.getElementById('track');
+  const rt = document.getElementById('r-title'), rx = document.getElementById('r-text');
+  places.forEach((p, i) => {
+    const b = document.createElement('button');
+    b.className = 'pl'; b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+    const d = document.createElement('span'); d.className = 'dot'; d.textContent = i;
+    const n = document.createElement('span'); n.className = 'nm'; n.textContent = p[0].replace('The ', '');
+    const w = document.createElement('span'); w.className = 'iw'; w.textContent = p[1];
+    b.append(d, n, w);
+    b.addEventListener('click', () => pick(i));
+    track.appendChild(b);
+  });
+  function pick(i){
+    [...track.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+    rt.textContent = i + ' · ' + places[i][0];
+    const s = document.createElement('small'); s.textContent = places[i][1]; rt.appendChild(s);
+    rx.textContent = places[i][2];
+    pin.style.left = spots[i][0] + '%'; pin.style.top = spots[i][1] + '%';
+    pin.classList.toggle('r', spots[i][0] > 84);
+    pin.classList.toggle('l', spots[i][0] < 12);
+    try { localStorage.setItem('pinpoint-place', i); } catch (e) {}
+  }
+  let start = 3;
+  try { const v = parseInt(localStorage.getItem('pinpoint-place'), 10); if (v >= 0 && v <= 9) start = v; } catch (e) {}
+  pick(start);
+}
+</script>
+</body>
+</html>
