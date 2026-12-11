@@ -1,15 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2QRG0XWBZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-X2QRG0XWBZ');
-</script>
-
+<!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
+<script src="/consent.js" defer></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy · Dark Bloom Method</title>
@@ -63,7 +57,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer nav a{color:var(--muted)}
 <tr><td>Booking details (name, email, chosen time, answers you give in the booking form) and what you choose to share in a session</td><td>You book or attend a Pinpoint session</td><td>To schedule and hold the session</td></tr>
 <tr><td>Event attendance details; the name you want in the acknowledgments</td><td>You buy Founding Firebloom</td><td>To send event information and admit you</td></tr>
 <tr><td>Email engagement (opens, clicks)</td><td>You receive our emails</td><td>To understand which texts readers value; you can ask us to turn this off for you</td></tr>
-<tr><td>Usage data (pages viewed, time on page, the site that sent you, device and browser type, approximate location such as city or country)</td><td>You visit the Sites</td><td>Measured with Google Analytics to understand which pages readers use and to improve the Sites</td></tr>
+<tr><td>Usage data (pages viewed, time on page, the site that sent you, device and browser type, approximate location such as city or country)</td><td>You visit the Sites</td><td>Measured with Google Analytics, only if you accept analytics cookies, to understand which pages readers use and to improve the Sites</td></tr>
 <tr><td>Technical data (IP address, browser, pages visited)</td><td>You visit the Sites</td><td>To run, secure and improve the Sites and prevent fraud</td></tr>
 </tbody></table></div>
 <p>We do not sell or rent your personal information, and we do not share it for cross-context behavioral advertising. We do not use your personal information for automated decision-making that has legal or similar effects on you.</p>
@@ -74,17 +68,18 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer nav a{color:var(--muted)}
 <li><strong>GitHub Pages</strong> (GitHub, Inc.): hosting of darkbloommethod.com</li>
 <li><strong>Stripe</strong>: payments, tax calculation and receipts</li>
 <li><strong>Google Workspace</strong>: business email and files</li>
-<li><strong>Google Analytics</strong> (Google LLC): measuring visits to the Sites</li>
+<li><strong>Google Analytics</strong> (Google LLC): measuring visits to the Sites, if you accept analytics cookies</li>
 <li><strong>Calendly</strong> and <strong>Zoom</strong>: booking and holding Pinpoint sessions</li>
 <li><strong>Zapier</strong>: automation that sends you your booking email after payment and notifies us of new orders</li>
 <li><strong>Telegram</strong>: private notifications to us about new orders (your name, email and what you bought)</li>
 <li><strong>Our printer and shipping carriers</strong>: printing and delivering the book</li>
 </ul>
 <p>They may store data in the United States and other countries and are bound by their own privacy and security terms. We may also disclose information if the law requires it, to protect rights and safety, or to a successor if the business is transferred (we will tell you first).</p>
-<h2>3. Cookies and analytics</h2>
-<p>The Sites use essential cookies to keep you signed in and to process payments.</p>
-<p>We also use <strong>Google Analytics</strong>, which sets its own cookies (such as _ga) to count visits and see how pages are used. Google Analytics does not log or store full IP addresses. We have not turned on Google signals or Google's advertising features, we do not use advertising cookies, and we do not use analytics data to show you ads. Analytics data is kept for no longer than 14 months.</p>
-<p>You can block or delete cookies in your browser settings, or install Google's opt-out add-on at <a href="https://tools.google.com/dlpage/gaoptout">tools.google.com/dlpage/gaoptout</a>. Blocking analytics cookies does not affect your access to the Sites.</p>
+<h2 id="cookies">3. Cookies and analytics</h2>
+<p><strong>Essential cookies and storage.</strong> The Sites use essential cookies to keep you signed in and to process payments, and keep your cookie choice in your browser's local storage. These are needed for the Sites to work, so they do not ask for your consent.</p>
+<p><strong>Google Analytics runs only with your consent.</strong> On your first visit to each Site, a banner asks whether you allow analytics cookies, with equal Accept and Decline buttons. Until you choose Accept, Google Analytics is not loaded, sets no cookies and receives no data from your visit. If you choose Accept, Google Analytics sets its own cookies (such as _ga) to count visits and see how pages are used. Google Analytics does not log or store full IP addresses. We have not turned on Google signals or Google's advertising features, we do not use advertising cookies, and we do not use analytics data to show you ads. Analytics data is kept for no longer than 14 months.</p>
+<p><strong>Changing your choice.</strong> You can change or withdraw your choice at any time with the <a href="#cookie-settings" data-cookie-settings>Cookie settings</a> link at the bottom of every page. If you withdraw it, Google Analytics stops and its cookies are removed from that Site. We remember your choice for 12 months and then ask again. You can also block or delete cookies in your browser settings. Declining analytics cookies does not affect your access to the Sites.</p>
+<p><strong>Ghost visit counter.</strong> totheothershorebook.com also counts page views with Ghost's built-in web analytics. It sets no cookies, stores nothing in your browser and does not identify you; it records the page, the site that sent you, your browser type and an approximate country.</p>
 <h2>4. Do Not Track and privacy signals</h2>
 <p>Your browser may send a "Do Not Track" signal. Because there is no common standard for it, the Sites do not respond to it differently. Google Analytics measures visits to our own Sites only; we do not track you across other websites. We honor Global Privacy Control signals as a request to opt out of any sale or sharing, which we do not do in any case.</p>
 <h2>5. How long we keep data</h2>
@@ -119,7 +114,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer nav a{color:var(--muted)}
 <footer>
   <div class="wrap">
     <span>© 2026 Kseniia Pletner · Dark Bloom Method</span>
-    <nav aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav>
+    <nav aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="#cookie-settings" data-cookie-settings>Cookie settings</a></nav>
   </div>
 </footer>
 </body>
