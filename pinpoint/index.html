@@ -182,6 +182,7 @@ section{padding-block:clamp(72px,9vw,112px)}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:28px 40px;font-size:13px;color:var(--muted)}
 footer p{margin:0;max-width:80ch}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
 
 @media (max-width:1000px){
   .layers{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -313,6 +314,7 @@ footer p{margin:0;max-width:80ch}
         <p class="price">$300</p>
         <a class="btn" data-book="pinpoint" href="#contact">Book a Pinpoint</a>
         <p class="contact-line" style="margin:0">If you go on to longer work with me within 14 days, your $300 counts toward it.</p>
+        <p class="contact-line" style="margin:0">By booking you agree to the <a href="/terms/">Pinpoint Terms</a> (rescheduling and refunds), the <a href="/disclaimer/">Disclaimer</a> and the <a href="/privacy/">Privacy Policy</a>.</p>
         <p class="contact-line" id="contact" style="margin:0">Or write to me: <span>ksenia@darkbloommethod.com</span></p>
       </div>
     </div>
@@ -371,6 +373,7 @@ footer p{margin:0;max-width:80ch}
   <div class="wrap">
     <span>© 2026 Kseniia Pletner · Dark Bloom Method · ksenia@darkbloommethod.com</span>
     <p>Pinpoint is not therapy, counseling or medical care, and does not diagnose or treat any condition.</p>
+    <nav class="legal" aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav>
   </div>
 </footer>
 
