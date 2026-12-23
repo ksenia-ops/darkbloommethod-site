@@ -218,8 +218,8 @@ footer p{margin:0;max-width:80ch}
 .nav .btn{min-height:44px;padding:0 16px;font-size:12px;color:var(--ink)}
 .subnav{display:none}
 @media (max-width:1290px){.nav a:not(.btn){display:none}
-.subnav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 20px;padding:0 var(--gut) 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.subnav a{flex:none;color:var(--ash);text-decoration:none;padding-block:6px}.subnav a[aria-current="page"]{color:var(--gold)}}
-@media (max-width:400px){.subnav{gap:4px 14px;font-size:10px;letter-spacing:.1em}}
+.subnav{display:flex;flex-wrap:wrap;overflow-x:visible;justify-content:flex-start;gap:4px 20px;padding:0 var(--gut) 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.subnav a{flex:none;color:var(--ash);text-decoration:none;padding-block:6px}.subnav a[aria-current="page"]{color:var(--gold)}}
+@media (max-width:440px){.subnav{gap:4px 12px;font-size:10px;letter-spacing:.04em}}
 @media (min-width:761px) and (max-width:1290px){.subnav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0 30px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
 @media (max-width:420px){.brand{font-size:10px;letter-spacing:.14em;gap:8px}.brand img{width:28px;height:28px}.nav .btn{padding:0 12px;font-size:11px}}
 .nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
@@ -266,11 +266,11 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap">
     <a class="brand" href="/"><img src="/web/logo-mark.png" alt=""><span><b>Dark Bloom</b> Method</span></a>
     <nav class="nav" aria-label="Pages">
-      <a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/">Pinpoint session</a>
+      <a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders community</a><a href="/pinpoint/">Pinpoint session</a><a href="/about/">About me</a>
       <a class="btn" href="/work/">Work with me</a>
     </nav>
   </div>
-  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/">Pinpoint session</a></nav>
+  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders community</a><a href="/pinpoint/">Pinpoint session</a><a href="/about/">About me</a></nav>
 </header>
 
 <section class="hero" style="padding-top:0">
@@ -361,7 +361,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <p class="price">$18<small>per month · cancel anytime</small></p>
         <p class="wf-line">Wayfinders, a circle of friends on the path, while you're subscribed</p>
         <ul><li><b>Chapters and fragments</b> as they're written</li><li>Notes from the writing desk, when there are any</li><li>Every month you pay counts toward Until the Book</li></ul>
-        <a class="btn ghost" href="https://totheothershorebook.com/#tier-reader">Become a reader</a>
+        <a target="_blank" rel="noopener" class="btn ghost" href="https://totheothershorebook.com/#tier-reader">Become a reader</a>
       </div>
       <div class="fmt feat">
         <span class="lbl">One payment</span>
@@ -369,7 +369,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <p class="price">$160<small>once · no renewals</small></p>
         <p class="wf-line">Wayfinders, a circle of friends on the path, until December 31, 2028</p>
         <ul><li><b>Everything a Reader gets,</b> for as long as the writing takes</li><li>As a gift, <b>the First Fire Edition</b> when the book is out</li></ul>
-        <a class="btn" href="https://totheothershorebook.com/#ways">Walk with me to the end</a>
+        <a target="_blank" rel="noopener" class="btn" href="https://totheothershorebook.com/#ways">Walk with me to the end</a>
       </div>
       <div class="fmt">
         <span class="lbl">One payment · 1:1 with me</span>
@@ -377,7 +377,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <p class="price">$555<small>once · only 21</small></p>
         <p class="wf-line">Wayfinders for life, a circle of friends on the path</p>
         <ul><li><b>Everything in Until the Book</b></li><li><b>A Pinpoint Session with me</b></li><li><b>The launch evening, in person</b></li><li>As a gift, the <b>Firebloom Edition</b>, numbered and signed</li></ul>
-        <a class="btn ghost" href="https://totheothershorebook.com/#ways">Become a founding reader</a>
+        <a target="_blank" rel="noopener" class="btn ghost" href="https://totheothershorebook.com/#ways">Become a founding reader</a>
       </div>
     </div>
     <p class="contact-line">You join on the book's site, where every way of reading is set out in full. Questions: <span>ksenia@darkbloommethod.com</span></p>
@@ -400,7 +400,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   </div>
 </section>
 
-<nav class="wrap pagenext" aria-label="Previous and next page"><a href="/method/">← The method</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book ↗</a><a href="/about/">The author →</a></nav>
+<nav class="wrap pagenext" aria-label="Previous and next page"><a href="/method/">← The method</a><a href="/pinpoint/">Pinpoint session →</a></nav>
 <section class="close">
   <div class="close-bg" aria-hidden="true"></div>
   <div class="wrap">
