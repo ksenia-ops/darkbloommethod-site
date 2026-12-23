@@ -377,7 +377,7 @@ footer p{margin:0;max-width:80ch}
 @media (max-width:1340px){.nav a:not(.btn){display:none}
 .subnav{display:flex;flex-wrap:wrap;overflow-x:visible;justify-content:flex-start;gap:4px 20px;padding:0 var(--gut) 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.subnav a{flex:none;color:var(--ash);text-decoration:none;padding-block:6px}.subnav a[aria-current="page"]{color:var(--gold)}}
 @media (max-width:420px){.brand{font-size:10px;letter-spacing:.14em;gap:8px}.brand img{width:28px;height:28px}.nav .btn{padding:0 12px;font-size:11px}}
-@media (max-width:440px){.subnav{gap:4px 12px;font-size:10px;letter-spacing:.04em}}
+@media (max-width:440px){.subnav{box-sizing:border-box;max-width:425px;gap:4px 12px;font-size:10px;letter-spacing:.04em}}
 @media (min-width:761px) and (max-width:1340px){.subnav{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 26px;letter-spacing:.1em;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
 .nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
 footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
@@ -391,11 +391,11 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap">
     <a class="brand" href="/"><img src="/web/logo-mark.png" alt=""><span><b>Dark Bloom</b> Method</span></a>
     <nav class="nav" aria-label="Pages">
-      <a href="/map/" aria-current="page">The map</a><a href="/method/">The method</a><a href="/wayfinders/">Wayfinders community</a><a href="/pinpoint/">Pinpoint session</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/about/">About me</a>
+      <a href="/map/" aria-current="page">The map</a><a href="/method/">The method</a><a href="/pinpoint/">Pinpoint session</a><a href="/wayfinders/">Wayfinders community</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/about/">About me</a>
       <a class="btn" href="/work/">Work with me</a>
     </nav>
   </div>
-  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/" aria-current="page">The map</a><a href="/method/">The method</a><a href="/wayfinders/">Wayfinders community</a><a href="/pinpoint/">Pinpoint session</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/about/">About me</a></nav>
+  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/" aria-current="page">The map</a><a href="/method/">The method</a><a href="/pinpoint/">Pinpoint session</a><a href="/wayfinders/">Wayfinders community</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/about/">About me</a></nav>
 </header>
 <section class="chapter pagehead" aria-label="The map">
   <div class="wrap rv">
