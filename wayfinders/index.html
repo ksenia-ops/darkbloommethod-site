@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wayfinders · Dark Bloom Method</title>
+<meta name="description" content="Wayfinders: a circle of friends on the soul's path. A place to tell your own story, hear the others', and belong as you are.">
+<link rel="canonical" href="https://darkbloommethod.com/wayfinders/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkbloommethod.com/wayfinders/">
+<meta property="og:title" content="Wayfinders · Dark Bloom Method">
+<meta property="og:description" content="Wayfinders: a circle of friends on the soul's path. A place to tell your own story, hear the others', and belong as you are.">
+<meta property="og:image" content="https://darkbloommethod.com/web/wayfinders-circle.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: quiet, exact, in Ksenia's own lines from the map. Not coaching talk.
+   IDEA: the map from the book, with one dot that says "you are here".
+   PICTURE: the ten places as a line across the first screen; the visitor picks hers and it lights up.
+   COLOUR and TYPE: the book's near-black, bone and antique gold, wine for depth; Bricolage Grotesque 800 + Inter.
+   LAYOUT: hero with the map line; what you leave with; one session card; how it goes; author; questions; closing line. */
+:root{
+  --ink:#0B0B0C; --deep:#121011; --bone:#EDE6DA; --ash:#B4B6B5; --muted:#8f877d; --line:#3A3532;
+  --gold:#B8915C; --wine:#4E1F27; --rose:#C98A8F;
+  --display:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;
+  --body:'Inter',Arial,sans-serif;
+  --gut:clamp(20px,5vw,72px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ink);color:var(--bone);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--gold)}a:hover{color:var(--bone)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%}
+h1,h2,h3{text-wrap:balance}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{margin:0 0 18px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.h2{margin:0 0 22px;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.03em}
+.gold{color:var(--gold)}
+.hi{color:var(--bone)}
+.lede{margin:0;font-size:19px;line-height:1.65;color:var(--ash);max-width:62ch}
+section{padding-block:clamp(72px,9vw,112px)}
+.rule-top{border-top:1px solid var(--line)}
+
+
+/* hero */
+.hero{position:relative;padding-block:24px 0;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(/web/darkness.jpg) center top/cover no-repeat;opacity:.55}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2) 0%,rgba(11,11,12,.55) 55%,var(--ink) 100%)}
+.hero .wrap{position:relative}
+.hero-copy{padding-block:clamp(40px,7vw,96px) 40px;max-width:900px}
+.h1{margin:0 0 26px;font-family:var(--display);font-weight:800;font-size:clamp(60px,9vw,136px);line-height:.9;letter-spacing:-.04em}
+.h1 span{display:block}
+.sub{margin:0 0 18px;font-family:var(--display);font-weight:800;font-size:clamp(22px,2.4vw,32px);line-height:1.2;text-transform:uppercase;letter-spacing:.02em;max-width:30ch}
+.hero-copy p.t{margin:0;font-size:19px;line-height:1.7;color:var(--ash);max-width:56ch}
+
+/* the plate: ten places */
+.plate{position:relative;margin-top:8px;padding:28px 0 40px}
+.plate-label{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.track{position:relative;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0}
+.track::before{content:"";position:absolute;left:5%;right:5%;top:22px;height:1px;background:linear-gradient(90deg,var(--line),var(--gold) 50%,var(--line))}
+.pl{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 2px;background:none;border:0;color:var(--ash);font:inherit;cursor:pointer;min-height:44px}
+.pl .dot{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);border:1px solid var(--line);font-family:var(--display);font-weight:800;font-size:15px;color:var(--muted);transition:background .3s,border-color .3s,color .3s,box-shadow .4s}
+.pl .nm{font-family:var(--display);font-weight:600;font-size:13px;line-height:1.15;text-align:center;text-transform:uppercase;letter-spacing:.04em}
+.pl .iw{font-size:12px;color:var(--gold)}
+.pl:hover .dot{border-color:var(--gold);color:var(--bone)}
+.pl[aria-pressed=true] .dot{background:var(--gold);border-color:var(--gold);color:var(--ink);box-shadow:0 0 0 8px rgba(184,145,92,.16),0 0 36px 6px rgba(184,145,92,.35)}
+.pl[aria-pressed=true] .nm{color:var(--bone)}
+.mapart{position:relative;margin:0 0 30px;aspect-ratio:1774/887;overflow:hidden;background:#0d1730}
+.mapart img{width:100%;height:100%;object-fit:cover;transform-origin:30% 40%;animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.05)}}
+.pin{position:absolute;left:23%;top:20%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(11,11,12,.55),0 0 22px 6px rgba(232,190,120,.65);transition:left 1.1s cubic-bezier(.6,.05,.25,1),top 1.1s cubic-bezier(.6,.05,.25,1);animation:drop .8s cubic-bezier(.2,1.4,.4,1) .4s both}
+.pin::before,.pin::after{content:"";position:absolute;inset:-3px;border:1.5px solid var(--gold);border-radius:50%;animation:ripple 2.6s ease-out infinite}
+.pin::after{animation-delay:1.3s}
+@keyframes ripple{from{transform:scale(1);opacity:.9}to{transform:scale(5);opacity:0}}
+@keyframes drop{from{transform:translateY(-40px) scale(.2);opacity:0}to{transform:none;opacity:1}}
+.pin b{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.22em;color:var(--bone);text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.pin.r b{left:auto;right:-6px;transform:none}
+.pin.l b{left:-6px;transform:none}
+@media (max-width:760px){.pin{width:11px;height:11px;margin:-5.5px 0 0 -5.5px}.pin b{font-size:9px;bottom:18px}}
+@media (prefers-reduced-motion:reduce){.mapart img,.pin,.pin::before,.pin::after{animation:none!important}}
+.readout{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;padding:26px 28px;background:rgba(28,26,25,.78);border-top:3px solid var(--gold);backdrop-filter:blur(6px)}
+.readout h3{margin:0 0 8px;font-family:var(--display);font-weight:800;font-size:26px;line-height:1.05;text-transform:uppercase}
+.readout h3 small{display:block;margin-top:10px;font-family:var(--body);font-weight:500;font-size:13px;letter-spacing:.12em;color:var(--gold);white-space:nowrap}
+.readout p{margin:0;color:var(--ash);font-size:16px;line-height:1.65;max-width:70ch}
+.readout p.k{margin-top:10px;color:var(--bone)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:0 24px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s,box-shadow .4s;white-space:nowrap}
+.btn:hover,.btn:focus-visible{background:var(--bone);border-color:var(--bone);color:var(--ink);box-shadow:0 0 28px 2px rgba(184,145,92,.4)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+/* outcome */
+.outcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.quote{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em}
+.quote .gold{display:block}
+.light{margin:40px 0 0;max-width:460px}
+.light img{display:block;width:100%;height:auto}
+.rings{position:relative;margin:36px 0 0;max-width:560px}
+.rings img{width:100%;height:auto}
+.flame{position:absolute;left:62.6%;top:33.4%;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.55) 0%,rgba(255,170,80,.18) 35%,rgba(255,160,70,0) 70%);mix-blend-mode:screen;animation:flicker 3.2s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:.75;transform:scale(1)}30%{opacity:1;transform:scale(1.12)}55%{opacity:.82;transform:scale(.96)}75%{opacity:.95;transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.flame{animation:none}}
+.col{display:flex;flex-direction:column;gap:16px;font-size:17px;line-height:1.7;color:var(--ash)}
+.col p{margin:0}
+
+/* six layers */
+.layers{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.layers li{background:var(--ink);padding:30px 28px 32px;display:flex;flex-direction:column;gap:12px}
+.layers li.deep{background:linear-gradient(180deg,rgba(78,31,39,.55),rgba(78,31,39,.25))}
+.layers .n{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--gold)}
+.layers h3{margin:0;font-family:var(--display);font-weight:800;font-size:20px;line-height:1.15;text-transform:uppercase}
+.layers p{margin:0;font-size:15px;line-height:1.65;color:var(--ash)}
+.layers .in{margin-top:auto;padding-top:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.layers .in b{color:var(--gold);font-weight:500}
+
+/* formats */
+.formats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px}
+.fmt{display:flex;flex-direction:column;gap:18px;padding:36px 32px;background:rgba(28,26,25,.6);border-top:3px solid var(--line)}
+.fmt.feat{border-top-color:var(--gold);background:rgba(78,31,39,.45)}
+.fmt h3{margin:0;font-family:var(--display);font-weight:800;font-size:28px;line-height:1;text-transform:uppercase}
+.price{margin:0;font-family:var(--display);font-weight:800;font-size:56px;line-height:1;white-space:nowrap}
+.price small{display:block;margin-top:10px;font-family:var(--body);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:normal}
+.fmt ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.6;color:var(--ash);flex:1}
+.fmt li{position:relative;padding-left:20px}
+.fmt li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.fmt li b{color:var(--bone);font-weight:500}
+.fmt .btn{width:100%}
+.contact-line{margin:18px 0 0;font-size:14px;color:var(--muted)}
+.contact-line span{color:var(--gold);user-select:all}
+
+/* steps */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps li{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:22px}
+.steps .n{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--gold)}
+.steps h3{margin:0;font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;line-height:1.1}
+.steps p{margin:0;color:var(--ash);font-size:16px;line-height:1.65}
+
+/* author */
+.author{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.author figure{margin:0;aspect-ratio:1/1;overflow:hidden;max-width:420px}
+.author figure img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.mark{display:flex;align-items:center;gap:20px;margin-top:10px}
+.mark img{width:84px;height:84px;flex:none}
+.mark b{font-family:var(--display);font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--bone)}
+.mark span{display:block;margin-top:6px;font-family:var(--display);font-weight:500;font-size:12px;letter-spacing:.5em;color:var(--gold)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:600;font-size:20px;line-height:1.3;color:var(--bone)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;color:var(--gold)}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:12px 0 0;max-width:62ch;font-size:16px;line-height:1.7;color:var(--ash)}
+
+/* closing */
+.close{position:relative;overflow:hidden;text-align:center}
+.close-bg{position:absolute;inset:0;background:url(/web/protea.jpg) center 35%/cover no-repeat;opacity:.35}
+.close-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0%,rgba(11,11,12,.55) 40%,rgba(11,11,12,.7) 100%)}
+.close .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px}
+.close .h2{max-width:18ch;margin:0}
+.close-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:28px 40px;font-size:13px;color:var(--muted)}
+footer p{margin:0;max-width:80ch}
+
+@media (max-width:1000px){
+  .layers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .track{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}
+  .track::before{display:none}
+}
+@media (max-width:760px){
+  .outcome,.formats,.author,.faq,.steps{grid-template-columns:minmax(0,1fr);gap:36px}
+  .light{margin-top:28px;max-width:420px}
+  .layers{grid-template-columns:minmax(0,1fr)}
+  .readout{grid-template-columns:minmax(0,1fr);padding:22px 20px}
+  .readout .btn{width:100%}
+  .pl .nm{font-size:9.5px;letter-spacing:0}
+  .pl .iw{display:none}
+  .fmt{padding:28px 22px}
+  .price{font-size:48px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.three{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.three li{background:var(--ink);padding:32px 28px 34px;display:flex;flex-direction:column;gap:12px}
+.three .n{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--gold)}
+.three h3{margin:0;font-family:var(--display);font-weight:800;font-size:24px;line-height:1.1;text-transform:uppercase}
+.three p{margin:0;font-size:16px;line-height:1.7;color:var(--ash)}
+.one{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:44px;padding:40px;background:rgba(78,31,39,.45);border-top:3px solid var(--gold)}
+.one h3{margin:0 0 14px;font-family:var(--display);font-weight:800;font-size:30px;line-height:1;text-transform:uppercase}
+.one .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0;padding:0;list-style:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.one .buy{display:flex;flex-direction:column;gap:14px}
+.one .btn{width:100%}
+.card-mark{width:clamp(120px,14vw,168px);height:auto;margin:0 0 24px;filter:drop-shadow(0 0 26px rgba(184,145,92,.4));animation:glow 6s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 18px rgba(184,145,92,.3))}50%{filter:drop-shadow(0 0 34px rgba(184,145,92,.6))}}
+@media (prefers-reduced-motion:reduce){.card-mark{animation:none}}
+.dotline{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(184,145,92,.18);margin-right:12px;vertical-align:2px}
+.three.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){.three,.three.four,.one{grid-template-columns:minmax(0,1fr)}.one{padding:28px 22px;gap:28px}}
+</style>
+<style>
+.hdr{position:sticky;top:0;z-index:40;background:rgba(11,11,12,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(58,53,50,.6)}
+.hdr .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ash);white-space:nowrap}
+.brand img{width:34px;height:34px}.brand b{color:var(--gold);font-weight:600}
+.nav{display:flex;align-items:center;gap:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.nav a{color:var(--ash);text-decoration:none;padding-block:12px;white-space:nowrap}.nav a:hover{color:var(--bone)}
+.nav a[aria-current="page"]{color:var(--gold)}
+.nav .btn{min-height:44px;padding:0 16px;font-size:12px;color:var(--ink)}
+.subnav{display:none}
+@media (max-width:1290px){.nav a:not(.btn){display:none}
+.subnav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 20px;padding:0 var(--gut) 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.subnav a{flex:none;color:var(--ash);text-decoration:none;padding-block:6px}.subnav a[aria-current="page"]{color:var(--gold)}}
+@media (max-width:400px){.subnav{gap:4px 14px;font-size:10px;letter-spacing:.1em}}
+@media (min-width:761px) and (max-width:1290px){.subnav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0 30px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
+@media (max-width:420px){.brand{font-size:10px;letter-spacing:.14em;gap:8px}.brand img{width:28px;height:28px}.nav .btn{padding:0 12px;font-size:11px}}
+.nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
+</style>
+<!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
+<script src="/consent.js" defer></script>
+<style>
+.voices .vfeat{margin:36px 0 0;padding:32px 0 0;border-top:1px solid var(--gold);max-width:880px}
+.voices .vfeat blockquote{margin:0}.voices .vfeat p{margin:0;font-size:clamp(19px,1.9vw,24px);line-height:1.6;color:var(--bone)}
+.voices .vfeat blockquote::before,.voices .vq blockquote::before{content:"\201C";display:block;font-family:var(--display);font-weight:800;line-height:.6;color:var(--gold)}
+.voices .vfeat blockquote::before{font-size:72px;margin-bottom:14px}
+.voices figcaption{margin-top:18px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.vgrid{columns:3 280px;column-gap:24px;margin-top:44px}.vgrid.two{columns:2 340px}
+.vq{break-inside:avoid;display:inline-block;width:100%;box-sizing:border-box;margin:0 0 24px;padding:28px 26px 24px;background:var(--card);border-top:2px solid var(--gold)}
+.vq blockquote{margin:0}.vq blockquote::before{font-size:52px;margin-bottom:10px}
+.vq p{margin:0;font-size:16px;line-height:1.7;color:var(--ash)}
+@media (max-width:600px){.vq{padding:24px 20px 20px}}
+</style>
+</head>
+<style>
+.hero-bg.wf{background:url(/web/map.jpg) 60% 40%/cover no-repeat;opacity:.45}
+.circle{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.circle figure{margin:0}.circle img{width:100%;height:auto}
+.belong{background:var(--wine)}.belong .quote{max-width:26ch;font-size:clamp(32px,4.4vw,58px);line-height:1.08}.belong .quote .gold{margin-top:.5em}
+.belong .lede{margin-top:28px;color:var(--bone)}
+@media (max-width:860px){.circle{grid-template-columns:minmax(0,1fr);gap:36px}}
+.hero-copy .when{margin:22px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.hero-copy .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.formats.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fmt .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.fmt .wf-line{margin:0;padding:12px 14px;border-left:2px solid var(--gold);background:rgba(184,145,92,.08);font-size:15px;line-height:1.55;color:var(--bone)}
+@media (max-width:1000px){.formats.tiers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/web/logo-mark.png" alt=""><span><b>Dark Bloom</b> Method</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/">Pinpoint session</a>
+      <a class="btn" href="/work/">Work with me</a>
+    </nav>
+  </div>
+  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/" aria-current="page">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/">Pinpoint session</a></nav>
+</header>
+
+<section class="hero" style="padding-top:0">
+  <div class="hero-bg wf" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Wayfinders · the Dark Bloom community</p>
+      <h1 class="h1"><span>No one can make</span><span>the crossing for you.</span><span class="gold">You don't have to make it alone.</span></h1>
+      <p class="sub">Wayfinders is a private circle of friends on the soul's path.</p>
+      <p class="t">People walking the Dark Bloom path, each from their own place on the map. <span class="hi">Some at the edge, some deep in the dark, some already on the other shore.</span></p>
+      <div class="acts"><a class="btn" href="#join">How to join</a><a class="btn ghost" href="/map/">See the map</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap circle">
+    <figure><img src="/web/wayfinders-circle.jpg" width="1086" height="1448" alt="Oil painting: seven people gathered around an old map. One points to a golden mark on it, two look up into the distance."></figure>
+    <div>
+      <p class="eyebrow">Friends on the way</p>
+      <h2 class="h2">The people around you may not see <span class="gold">where you're going.</span></h2>
+      <div class="col">
+        <p>When you leave the paved road, the talk at the table changes. Your friends are still climbing, or wondering why you stopped.</p>
+        <p>Here you don't have to explain why the summit wasn't enough. Everyone has their own reason for being on this path. <span class="hi">You can say where you are, and someone will know the place.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 class="h2">Two spaces. <span class="gold">One for each other, one with me.</span></h2>
+    <div class="formats">
+      <div class="fmt">
+        <span class="lbl">Every day, among yourselves</span>
+        <h3>The circle</h3>
+        <ul>
+          <li><b>A private online space</b> where members talk to each other: posts, conversations, stories</li>
+          <li><b>It belongs to the people in it.</b> You don't need me to start a conversation, and I don't step into every one</li>
+          <li><b>A few simple rules:</b> we don't judge, advise, teach or treat each other. What's told here stays here</li>
+          <li><b>It opens when the first people have gathered,</b> so there's someone to talk to from day one</li>
+        </ul>
+      </div>
+      <div class="fmt feat">
+        <span class="lbl">Once a month, with me</span>
+        <h3>The call</h3>
+        <ul>
+          <li><b>90 minutes on Zoom</b> where you talk to me: your questions and requests, and I respond</li>
+          <li><b>About the method,</b> the place on the map where you are now, and the book while I'm writing it</li>
+          <li><b>Ask, or just listen.</b> Nobody has to take a turn or talk about themselves. Every call is recorded for members</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap outcome">
+    <div>
+      <p class="eyebrow">Your story matters</p>
+      <h2 class="h2">Not the polished version. <span class="gold">The one with the turns in it.</span></h2>
+    </div>
+    <div class="col">
+      <p>What you left. The moment you stood at the edge and didn't know if it would work. What you still can't explain.</p>
+      <p>There's a place in the circle for these stories. Tell yours in writing, when you're ready, in your own words. Nobody will fix it or grade it. Or just read the others' for as long as you like.</p>
+      <p class="hi">Someone here is standing where you once stood. Your story may be the light they walk by.</p>
+    </div>
+  </div>
+</section>
+
+<section class="belong">
+  <div class="wrap">
+    <p class="quote">Most places let you in if you wear the costume. The price is hiding your soul. <span class="gold">Here people look at each other with seeing eyes.</span></p>
+    <p class="lede">You show yourself as you are, and you see the other as they are.</p>
+  </div>
+</section>
+
+<section class="rule-top" id="join">
+  <div class="wrap">
+    <p class="eyebrow">How to join</p>
+    <h2 class="h2">Right now, the door <span class="gold">is the book.</span></h2>
+    <p class="lede">I'm writing <i>To the Other Shore</i>, the book of this method, live, chapter by chapter. Every paid way of reading it opens Wayfinders too.</p>
+    <div class="formats tiers">
+      <div class="fmt">
+        <span class="lbl">Monthly</span>
+        <h3>Reader</h3>
+        <p class="price">$18<small>per month · cancel anytime</small></p>
+        <p class="wf-line">Wayfinders, a circle of friends on the path, while you're subscribed</p>
+        <ul><li><b>Chapters and fragments</b> as they're written</li><li>Notes from the writing desk, when there are any</li><li>Every month you pay counts toward Until the Book</li></ul>
+        <a class="btn ghost" href="https://totheothershorebook.com/#tier-reader">Become a reader</a>
+      </div>
+      <div class="fmt feat">
+        <span class="lbl">One payment</span>
+        <h3>Until the Book</h3>
+        <p class="price">$160<small>once · no renewals</small></p>
+        <p class="wf-line">Wayfinders, a circle of friends on the path, until December 31, 2028</p>
+        <ul><li><b>Everything a Reader gets,</b> for as long as the writing takes</li><li>As a gift, <b>the First Fire Edition</b> when the book is out</li></ul>
+        <a class="btn" href="https://totheothershorebook.com/#ways">Walk with me to the end</a>
+      </div>
+      <div class="fmt">
+        <span class="lbl">One payment · 1:1 with me</span>
+        <h3>Founding Firebloom</h3>
+        <p class="price">$555<small>once · only 21</small></p>
+        <p class="wf-line">Wayfinders for life, a circle of friends on the path</p>
+        <ul><li><b>Everything in Until the Book</b></li><li><b>A Pinpoint Session with me</b></li><li><b>The launch evening, in person</b></li><li>As a gift, the <b>Firebloom Edition</b>, numbered and signed</li></ul>
+        <a class="btn ghost" href="https://totheothershorebook.com/#ways">Become a founding reader</a>
+      </div>
+    </div>
+    <p class="contact-line">You join on the book's site, where every way of reading is set out in full. Questions: <span>ksenia@darkbloommethod.com</span></p>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap faq">
+    <h2 class="h2">Before you join</h2>
+    <div>
+      <details><summary>Can I join Wayfinders without the book?</summary><p>Not right now. The circle is about the path, not only the book, but today the way in is through any paid way of reading it.</p></details>
+      <details><summary>When does the circle open?</summary><p>When the first people have gathered, so that there's someone to talk to from day one. Until then you have the chapters and the monthly call with me. I'll send you the invitation by email.</p></details>
+      <details><summary>Will you be in the circle too?</summary><p>Yes, as a reader, and now and then I write something of my own. But the circle is for members to talk to each other, so I don't reply to every post. If you want to ask me something, bring it to the monthly call. That's the time I keep for you.</p></details>
+      <details><summary>Do I have to tell my story?</summary><p>No. You can read, listen and stay quiet for as long as you like. If you do tell it, you choose what and when. Stories live in the circle in writing, not on the recorded call.</p></details>
+      <details><summary>What happens if I stop being a Reader?</summary><p>Your place in the circle lasts as long as you're a Reader. If you move to Until the Book, every month you've paid counts toward it: write to <a href="mailto:ksenia@darkbloommethod.com">ksenia@darkbloommethod.com</a>.</p></details>
+      <details><summary>What if I can't come to the call live?</summary><p>Every monthly call is recorded for members, so you can watch it when you can.</p></details>
+      <details><summary>Is this group therapy?</summary><p>No. Wayfinders is a circle of people on the same path, not treatment and not group therapy. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
+      <details><summary>What if I want to work with you one-on-one?</summary><p>Start with a <a href="/pinpoint/">Pinpoint session</a>: 90 minutes to find where you are on the map. <a href="/work/">All the ways to work with me</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="close-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2">Find where you are. <span class="gold">Then find your people.</span></h2>
+    <div class="close-ctas">
+      <a class="btn" href="#join">Join Wayfinders</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kseniia Pletner · Dark Bloom Method · ksenia@darkbloommethod.com</span>
+    <p>Wayfinders is not therapy, counseling or medical care, and does not diagnose or treat any condition.</p>
+    <nav class="legal" aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="#cookie-settings" data-cookie-settings>Cookie settings</a></nav>
+  </div>
+</footer>
+</body>
+</html>

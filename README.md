@@ -1,4 +1,7 @@
 # darkbloommethod.com
 
-Static site. `/pinpoint/` = Pinpoint session page (source: Claude artifact "Pinpoint Session").
-Booking link: edit `BOOK.pinpoint` in `pinpoint/index.html`.
+Static site on GitHub Pages; every push to `main` goes live.
+
+Pages: `/`, `/map/`, `/method/`, `/wayfinders/`, `/about/`, `/work/`, `/pinpoint/`, plus `/terms/`, `/privacy/`, `/disclaimer/`.
+Source of the pages: Claude artifact "Dark Bloom Method". Shared images are in `/web/`; `/pinpoint/web/` is kept for the social preview and email images.
+Booking link: `BOOK.pinpoint` in `pinpoint/index.html`. Map signup form (`map/index.html`) posts to Ghost at totheothershorebook.com.

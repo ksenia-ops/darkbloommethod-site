@@ -1,10 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
-<script src="/consent.js" defer></script>
-
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pinpoint Session</title>
@@ -14,8 +10,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://darkbloommethod.com/pinpoint/">
-<meta property="og:title" content="Pinpoint · Every map needs a dot that says you are here">
-<meta property="og:description" content="One 90-minute session with Ksenia Pletner to find your exact place on the map of the soul's path.">
+<meta property="og:title" content="Pinpoint Session">
+<meta property="og:description" content="Pinpoint: one 90-minute session with Ksenia Pletner to find your exact place on the map of the soul's path.">
 <meta property="og:image" content="https://darkbloommethod.com/pinpoint/web/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,14 +46,10 @@ h1,h2,h3{text-wrap:balance}
 section{padding-block:clamp(72px,9vw,112px)}
 .rule-top{border-top:1px solid var(--line)}
 
-/* header */
-.hdr .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ash)}
-.hdr b{color:var(--gold);font-weight:600}
-.hdr a{text-decoration:none}
 
 /* hero */
 .hero{position:relative;padding-block:24px 0;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url(web/darkness.jpg) center top/cover no-repeat;opacity:.55}
+.hero-bg{position:absolute;inset:0;background:url(/web/darkness.jpg) center top/cover no-repeat;opacity:.55}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2) 0%,rgba(11,11,12,.55) 55%,var(--ink) 100%)}
 .hero .wrap{position:relative}
 .hero-copy{padding-block:clamp(40px,7vw,96px) 40px;max-width:900px}
@@ -107,6 +99,8 @@ section{padding-block:clamp(72px,9vw,112px)}
 .outcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
 .quote{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em}
 .quote .gold{display:block}
+.light{margin:40px 0 0;max-width:460px}
+.light img{display:block;width:100%;height:auto}
 .rings{position:relative;margin:36px 0 0;max-width:560px}
 .rings img{width:100%;height:auto}
 .flame{position:absolute;left:62.6%;top:33.4%;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.55) 0%,rgba(255,170,80,.18) 35%,rgba(255,160,70,0) 70%);mix-blend-mode:screen;animation:flicker 3.2s ease-in-out infinite}
@@ -168,7 +162,7 @@ section{padding-block:clamp(72px,9vw,112px)}
 
 /* closing */
 .close{position:relative;overflow:hidden;text-align:center}
-.close-bg{position:absolute;inset:0;background:url(web/protea.jpg) center 35%/cover no-repeat;opacity:.35}
+.close-bg{position:absolute;inset:0;background:url(/web/protea.jpg) center 35%/cover no-repeat;opacity:.35}
 .close-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0%,rgba(11,11,12,.55) 40%,rgba(11,11,12,.7) 100%)}
 .close .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px}
 .close .h2{max-width:18ch;margin:0}
@@ -177,7 +171,6 @@ section{padding-block:clamp(72px,9vw,112px)}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:28px 40px;font-size:13px;color:var(--muted)}
 footer p{margin:0;max-width:80ch}
-footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
 
 @media (max-width:1000px){
   .layers{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -186,12 +179,12 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 }
 @media (max-width:760px){
   .outcome,.formats,.author,.faq,.steps{grid-template-columns:minmax(0,1fr);gap:36px}
+  .light{margin-top:28px;max-width:420px}
   .layers{grid-template-columns:minmax(0,1fr)}
   .readout{grid-template-columns:minmax(0,1fr);padding:22px 20px}
   .readout .btn{width:100%}
   .pl .nm{font-size:9.5px;letter-spacing:0}
   .pl .iw{display:none}
-  .hdr .wrap span:last-child{display:none}
   .fmt{padding:28px 22px}
   .price{font-size:48px}
 }
@@ -213,10 +206,28 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 .dotline{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(184,145,92,.18);margin-right:12px;vertical-align:2px}
 .three.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:760px){.three,.three.four,.one{grid-template-columns:minmax(0,1fr)}.one{padding:28px 22px;gap:28px}}
-.light{margin:40px 0 0;max-width:460px}
-.light img{display:block;width:100%;height:auto}
-@media (max-width:760px){.light{margin-top:28px;max-width:420px}}
 </style>
+<style>
+.hdr{position:sticky;top:0;z-index:40;background:rgba(11,11,12,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(58,53,50,.6)}
+.hdr .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ash);white-space:nowrap}
+.brand img{width:34px;height:34px}.brand b{color:var(--gold);font-weight:600}
+.nav{display:flex;align-items:center;gap:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.nav a{color:var(--ash);text-decoration:none;padding-block:12px;white-space:nowrap}.nav a:hover{color:var(--bone)}
+.nav a[aria-current="page"]{color:var(--gold)}
+.nav .btn{min-height:44px;padding:0 16px;font-size:12px;color:var(--ink)}
+.subnav{display:none}
+@media (max-width:1290px){.nav a:not(.btn){display:none}
+.subnav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 20px;padding:0 var(--gut) 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.subnav a{flex:none;color:var(--ash);text-decoration:none;padding-block:6px}.subnav a[aria-current="page"]{color:var(--gold)}}
+@media (max-width:400px){.subnav{gap:4px 14px;font-size:10px;letter-spacing:.1em}}
+@media (min-width:761px) and (max-width:1290px){.subnav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0 30px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
+@media (max-width:420px){.brand{font-size:10px;letter-spacing:.14em;gap:8px}.brand img{width:28px;height:28px}.nav .btn{padding:0 12px;font-size:11px}}
+.nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
+</style>
+<!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
+<script src="/consent.js" defer></script>
 <style>
 .voices .vfeat{margin:36px 0 0;padding:32px 0 0;border-top:1px solid var(--gold);max-width:880px}
 .voices .vfeat blockquote{margin:0}.voices .vfeat p{margin:0;font-size:clamp(19px,1.9vw,24px);line-height:1.6;color:var(--bone)}
@@ -224,7 +235,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 .voices .vfeat blockquote::before{font-size:72px;margin-bottom:14px}
 .voices figcaption{margin-top:18px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .vgrid{columns:3 280px;column-gap:24px;margin-top:44px}.vgrid.two{columns:2 340px}
-.vq{break-inside:avoid;display:inline-block;width:100%;box-sizing:border-box;margin:0 0 24px;padding:28px 26px 24px;background:var(--card,rgba(28,26,25,.6));border-top:2px solid var(--gold)}
+.vq{break-inside:avoid;display:inline-block;width:100%;box-sizing:border-box;margin:0 0 24px;padding:28px 26px 24px;background:var(--card);border-top:2px solid var(--gold)}
 .vq blockquote{margin:0}.vq blockquote::before{font-size:52px;margin-bottom:10px}
 .vq p{margin:0;font-size:16px;line-height:1.7;color:var(--ash)}
 @media (max-width:600px){.vq{padding:24px 20px 20px}}
@@ -234,9 +245,13 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 
 <header class="hdr">
   <div class="wrap">
-    <span><b>Dark Bloom</b> Method</span>
-    <span>A session with Ksenia Pletner</span>
+    <a class="brand" href="/"><img src="/web/logo-mark.png" alt=""><span><b>Dark Bloom</b> Method</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/" aria-current="page">Pinpoint session</a>
+      <a class="btn" href="/work/">Work with me</a>
+    </nav>
   </div>
+  <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/">The map</a><a href="/method/">The method</a><a href="/wayfinders/">Wayfinders</a><a href="https://totheothershorebook.com">The book</a><a href="/about/">The author</a><a href="/pinpoint/" aria-current="page">Pinpoint session</a></nav>
 </header>
 
 <section class="hero" style="padding-top:0">
@@ -251,7 +266,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 
     <div class="plate" aria-label="The map of the soul's path">
       <div class="plate-label"><span>The map of the soul's path</span><span>Where are you standing now?</span></div>
-      <figure class="mapart"><img src="web/map.jpg" alt="Oil painting: a snow mountain and its reflection in still water on the left, a shore of red proteas and pines in warm light on the right"><span class="pin" id="pin" aria-hidden="true"><b>YOU ARE HERE</b></span></figure>
+      <figure class="mapart"><img src="/web/map.jpg" alt="Oil painting: a snow mountain and its reflection in still water on the left, a shore of red proteas and pines in warm light on the right"><span class="pin" id="pin" aria-hidden="true"><b>YOU ARE HERE</b></span></figure>
       <div class="track" id="track" role="group" aria-label="Choose the place where you think you stand"></div>
       <div class="readout" aria-live="polite">
         <div>
@@ -285,7 +300,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap outcome">
     <div>
       <p class="quote">Find where you are.<span class="gold">Then find your way.</span></p>
-      <figure class="light"><img src="web/pinpoint-summit.jpg" width="900" height="1200" loading="lazy" alt="A woman in a dark cloak and a blue and white floral dress standing on a snowy mountain peak, oil painting"></figure>
+      <figure class="light"><img src="/web/pinpoint-summit.jpg" width="900" height="1200" loading="lazy" alt="A woman in a dark cloak and a blue and white floral dress standing on a snowy mountain peak, oil painting"></figure>
     </div>
     <div class="col">
       <p class="eyebrow" style="margin:0">Why your own place is hard to read</p>
@@ -349,13 +364,13 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 
 <section class="rule-top">
   <div class="wrap author">
-    <figure><img src="web/author.jpg" alt="Ksenia Pletner, black-and-white portrait in profile"></figure>
+    <figure><img src="/web/author.jpg" alt="Ksenia Pletner, black-and-white portrait in profile"></figure>
     <div class="col">
       <p class="eyebrow" style="margin:0">Who reads the map with you</p>
       <h2 class="h2" style="margin:0">Ksenia Pletner</h2>
       <p>Trained in clinical psychology and certified in Clean Language and Symbolic Modelling. A decade on the corporate summit, at IBM and Microsoft, where alongside the job she built a coaching practice and a speaking career, helping people leave the paved road for their own path and sing their own song. Creator of the Dark Bloom Method, which brings together depth psychology, personal mythology and the language of metaphor.</p>
       <p class="hi">Four years ago she crossed to another shore of her own, from Moscow to California. She is writing the book <i>To the Other Shore</i> from there.</p>
-      <div class="mark" role="img" aria-label="Dark Bloom Method"><img src="web/logo-mark.png" alt=""><div aria-hidden="true"><b>DARK BLOOM</b><span>METHOD</span></div></div>
+      <div class="mark" role="img" aria-label="Dark Bloom Method"><img src="/web/logo-mark.png" alt=""><div aria-hidden="true"><b>DARK BLOOM</b><span>METHOD</span></div></div>
     </div>
   </div>
 </section>
@@ -364,11 +379,11 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap faq">
     <h2 class="h2">Before you book</h2>
     <div>
-      <details><summary>Do I need to read the map first?</summary><p>No. If you have, you'll recognize the places. If you haven't, you can get it free at totheothershorebook.com, or just come, and I'll show you where you are on it.</p></details>
+      <details><summary>Do I need to read the map first?</summary><p>No. If you have, you'll recognize the places. If you haven't, you can <a href="/map/#get-map">get it free</a>, or just come, and I'll show you where you are on it.</p></details>
       <details><summary>What if I think I'm between two places?</summary><p>You probably are. Many people stand between two places at once. Finding where exactly, between which two, is the work of the session.</p></details>
-      <details><summary>Is this therapy or coaching?</summary><p>No. Pinpoint is a reading of where you are, not treatment and not ongoing accompaniment. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
-      <details><summary>What if I want to go further after Pinpoint?</summary><p>Then we talk about it at the end of the session. If you go on to longer work with me within 14 days, the $300 you paid for Pinpoint counts toward it.</p></details>
       <details><summary>Can I reschedule or cancel?</summary><p>Yes. You can reschedule once for free with at least 24 hours' notice, using the link in your booking email. If you cancel before you pick a time, or at least 24 hours before your session, you get a full refund. Less than 24 hours before, the payment isn't refunded, but you can still use your free reschedule. A missed session, or arriving more than 15 minutes late without notice, counts as held. The full rules are in the <a href="/terms/">Pinpoint Terms</a>.</p></details>
+      <details><summary>Is this therapy or coaching?</summary><p>No. Pinpoint is a reading of where you are, not treatment and not ongoing accompaniment. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
+      <details><summary>What if I want to go further after Pinpoint?</summary><p>Then we talk about it at the end of the session. If you go on to longer work with me within 14 days, the $300 you paid for Pinpoint counts toward it. <a href="/work/">All the ways to work with me</a>.</p></details>
       <details><summary>How is this different from a natal chart or a personality type?</summary><p>Pinpoint doesn't replace them. A chart or a type speaks about who you are; Pinpoint reads where you are on the path right now, and what moves next.</p></details>
     </div>
   </div>
@@ -396,11 +411,10 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 {
   /* ===== Booking link: paste your Calendly / Stripe link here ===== */
   const BOOK = { pinpoint:'https://buy.stripe.com/6oU28l7HjdJk9JvdxP4Ja08' };
-  /* Empty = the button opens an email to Ksenia for now. */
+  /* Empty = the button scrolls to the contact email for now. */
   document.querySelectorAll('[data-book]').forEach(a => {
     const u = BOOK[a.dataset.book];
     if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
-    else { a.href = 'mailto:ksenia@darkbloommethod.com?subject=' + encodeURIComponent('Pinpoint session'); }
   });
 
   const places = [
