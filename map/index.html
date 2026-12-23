@@ -361,6 +361,7 @@ footer p{margin:0;max-width:80ch}
 @media (max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}.door{min-height:320px}}
 .pagenext{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:36px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 .pagenext a{color:var(--gold);text-decoration:none}.pagenext a:hover{color:var(--bone)}
+@media (max-width:600px){.pagenext{gap:12px;font-size:11px;letter-spacing:.06em}.pagenext a{white-space:nowrap;padding-block:8px}}
 </style>
 <style>
 .hdr{position:sticky;top:0;z-index:40;background:rgba(11,11,12,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(58,53,50,.6)}
@@ -472,7 +473,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
     </div>
   </div>
 </section>
-<div class="wrap pagenext"><span></span><a href="/method/">The method →</a></div>
+<nav class="wrap pagenext" aria-label="Previous and next page"><span></span><a href="/method/">The method →</a></nav>
 <section class="close">
   <div class="close-bg" aria-hidden="true"></div>
   <div class="wrap">
