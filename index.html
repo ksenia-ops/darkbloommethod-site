@@ -356,12 +356,15 @@ footer p{margin:0;max-width:80ch}
 .door::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.15) 0%,rgba(11,11,12,.55) 45%,#0B0B0C 92%)}
 .door:hover::before,.door:focus-visible::before{opacity:.6;transform:scale(1.04)}
 .door .dn{font-family:var(--display);font-weight:800;font-size:64px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
-.door h3{margin:auto 0 12px;font-family:var(--display);font-weight:800;font-size:clamp(28px,2.6vw,38px);line-height:1.05;text-transform:uppercase}
+.door h3{margin:auto 0 12px;font-family:var(--display);font-weight:800;font-size:clamp(28px,2.5vw,34px);line-height:1.05;text-transform:uppercase}
 .door p{margin:0 0 20px;color:var(--ash);font-size:15px;line-height:1.6}
 .door .go{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .door:hover .go{color:var(--bone)}
 @media (max-width:1080px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}.door{min-height:320px}}
+/* Titles, texts and links share rows across the cards, so titles sit at one height */
+@media (min-width:601px){@supports (grid-template-rows:subgrid){.doors{grid-template-rows:repeat(2,minmax(180px,1fr) auto auto auto)}.door{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.door h3{margin-top:0}}}
+@media (min-width:1081px){@supports (grid-template-rows:subgrid){.doors{grid-template-rows:minmax(180px,1fr) auto auto auto}}}
 .pagenext{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:36px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 .pagenext a{color:var(--gold);text-decoration:none}.pagenext a:hover{color:var(--bone)}
 </style>
