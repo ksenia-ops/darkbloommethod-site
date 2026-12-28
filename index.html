@@ -307,6 +307,8 @@ section{padding-block:clamp(72px,9vw,112px)}.rule-top{border-top:1px solid var(-
 .offer .btn{width:100%}
 .offer .more{margin-top:-4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-decoration:none}.offer .more:hover{color:var(--bone)}
 .offer.book{border-top-color:var(--rose)}
+.offer{position:relative}.offer .sq{display:block;width:84px;height:84px;object-fit:cover;border:1px solid rgba(184,145,92,.45)}
+@media (min-width:360px) and (max-width:1180px){.offer .sq{position:absolute;top:30px;right:30px;width:76px;height:76px}}
 @media (max-width:1180px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:960px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -457,6 +459,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
     <h2 class="h2 rv">Start <span class="gold">where you are</span></h2>
     <div class="offers">
       <article class="offer free rv">
+        <img class="sq" src="/web/card-map.jpg" width="240" height="240" loading="lazy" alt="">
         <small>Free</small>
         <h3>The map</h3>
         <p class="price">$0</p>
@@ -464,6 +467,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <a class="btn ghost" href="/map/#get-map">Get the map</a>
       </article>
       <article class="offer wf rv">
+        <img class="sq" src="/web/card-wayfinders.jpg" width="240" height="240" loading="lazy" alt="">
         <small>With the book</small>
         <h3>Wayfinders</h3>
         <p class="price">From $18</p>
@@ -472,6 +476,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <a class="btn ghost" href="/wayfinders/#join">Join with the book</a>
       </article>
       <article class="offer feat rv">
+        <img class="sq" src="/web/card-pinpoint.jpg" width="240" height="240" loading="lazy" alt="">
         <small>One session with me</small>
         <h3>Pinpoint</h3>
         <p class="price">$300</p>
@@ -480,6 +485,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <a class="btn" data-link="pinpoint" href="/pinpoint/">Book a Pinpoint</a>
       </article>
       <article class="offer book rv">
+        <img class="sq" src="/web/card-book.jpg" width="240" height="240" loading="lazy" alt="">
         <small>Written in public</small>
         <h3>The book</h3>
         <p class="price" style="font-size:30px;line-height:1.1">To the Other Shore</p>
@@ -488,7 +494,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <a target="_blank" rel="noopener" class="btn ghost" data-link="book" href="https://totheothershorebook.com">Follow the book</a>
       </article>
       </div>
-    <p class="lede rv" style="margin-top:28px;font-size:16px;max-width:none" id="contact">Longer work with me opens by invitation after a Pinpoint. <a href="/work/" style="white-space:nowrap">All the ways to work with me →</a><br><span style="white-space:nowrap">Write to me: <a href="mailto:ksenia@darkbloommethod.com">ksenia@darkbloommethod.com</a></span></p>
+    <p class="lede rv" style="margin-top:28px;font-size:16px;max-width:none" id="contact">Longer work with me opens by invitation after a Pinpoint. <a href="/work/" style="white-space:nowrap">All the ways to work with me →</a><br>Write to me: <a href="mailto:ksenia@darkbloommethod.com" style="white-space:nowrap">ksenia@darkbloommethod.com</a></p>
   </div>
 </section>
 <section class="rule-top">
