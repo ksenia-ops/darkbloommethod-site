@@ -385,6 +385,24 @@ footer p{margin:0;max-width:80ch}
 @media (min-width:761px) and (max-width:1290px){.subnav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0 30px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
 .nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
 footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
+/* painting behind the page title */
+.chapter.pagehead.art{background:var(--ink);padding-block:0}
+.art-bg{position:absolute;inset:0;background:url(/web/method-hero.jpg) 100% 60%/cover no-repeat}
+.art-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.72) 0%,rgba(11,11,12,.4) 34%,rgba(11,11,12,0) 58%),linear-gradient(180deg,rgba(11,11,12,0) 72%,var(--ink) 100%)}
+.chapter.pagehead.art .wrap{position:relative;min-height:clamp(440px,42vw,720px);align-items:center;padding-block:56px 72px}
+.chapter.pagehead.art .sub{max-width:24em;color:var(--bone)}
+@media (max-width:760px){.art-bg{background-position:92% 0;background-size:auto 460px}.art-bg::after{background:linear-gradient(180deg,rgba(11,11,12,0) 0%,rgba(11,11,12,.12) 38%,rgba(11,11,12,.62) 64%,var(--ink) 96%)}.chapter.pagehead.art .wrap{min-height:500px;align-items:end;padding-block:56px 36px}.chapter.pagehead.art .sub{max-width:none}.chapter.pagehead.art h1,.chapter.pagehead.art .sub,.chapter.pagehead.art .lab{text-shadow:0 1px 18px rgba(11,11,12,.75)}}
+/* phones: the same diagram redrawn upright, so it fits the width */
+.arcfig .arc-m{display:none}
+@media (max-width:760px){
+.arcfig.scroll{overflow:hidden;margin-inline:calc(var(--gut)*-1);padding-top:0;border-top:0}
+.arcfig.rv{opacity:1;transform:none}.arcfig .arc-w{display:none}.arcfig .arc-m{display:block;min-width:0;max-width:520px;margin-inline:auto;overflow:hidden}
+.arc-m .cult.q{font-size:12px;letter-spacing:.02em;fill:#a89f95}
+.arc-m .othl{font-size:13px;fill:#b5aca2}.arc-m .oth{stroke:#8f877d;stroke-width:1.6;stroke-dasharray:5 6}
+.arcfig .arc-m .mv text{font-size:15px}.arcfig .arc-m .mv .alc{font-size:13.5px;fill:#DDA3A7}
+.arc-m .tier{font-size:11px}.arcfig .arc-m .bl{transform-origin:290px 320px}
+.arc-m text{paint-order:stroke;stroke:rgba(11,11,12,.6);stroke-width:3px}
+}
 </style>
 <!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
@@ -401,7 +419,8 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   </div>
   <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/">The map</a><a href="/method/" aria-current="page">The method</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/pinpoint/">Pinpoint</a><a href="/wayfinders/">Wayfinders</a><a href="/about/">The author</a></nav>
 </header>
-<section class="chapter pagehead" aria-label="The method">
+<section class="chapter pagehead art" aria-label="The method">
+  <div class="art-bg" aria-hidden="true"></div>
   <div class="wrap rv">
     <div><p class="lab">Dark Bloom Method</p><h1 style="margin:0;font-family:var(--display);font-weight:800;font-size:clamp(48px,8vw,112px);line-height:.88;letter-spacing:-.035em;text-transform:uppercase;color:var(--bone)">The method</h1><p class="sub">How the descent moves, how it transmutes, what it is, and what it isn't.</p></div>
   </div>
@@ -416,7 +435,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
       <p class="lede rv">Every approach to a life that has stopped working moves in some direction. Dark Bloom goes down first, like a seed into dark earth: below the line culture drew, into what was pushed there. Only there does it crack open, take root, and break through into bloom.</p>
     </div>
     <figure class="arcfig scroll rv" id="arcfig" aria-label="Diagram: a line of what culture approves, with dark earth below it. From the present moment, three paths loop back to where they started, each at its own depth (fire and spirit, air and mind, water and emotions): spiritual practice rises and falls back, coaching climbs another small summit and returns, therapy dips into the past and comes back. Dark Bloom falls like a seed all the way down to earth and the body, into the dark earth through see and name, embraces it, cracks open and transmutes, puts down roots, then grows a stem forward and up that comes up on the other shore and opens into a protea in bloom.">
-      <svg viewBox="0 0 1000 600" role="img" aria-hidden="true">
+      <svg class="arc-w" viewBox="0 0 1000 600" role="img" aria-hidden="true">
         <defs>
           <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6760"/></marker>
           <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a14" stop-opacity=".55"/><stop offset="1" stop-color="#4E1F27" stop-opacity=".85"/></linearGradient>
@@ -466,6 +485,47 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <g class="mv m5"><circle cx="628" cy="385" r="6"/><text x="646" y="401">Grow through</text><circle cx="770" cy="282" r="6"/><text class="alc" x="786" y="314">reach the other shore</text></g>
         <text class="end" x="994" y="72" text-anchor="end" style="font-size:34px">The Bloom</text>
         
+      </svg>
+      <svg class="arc-m" viewBox="0 0 390 712" role="img" aria-hidden="true">
+        <defs>
+          <marker id="ahm" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f877d"/></marker>
+          <radialGradient id="seedglowm"><stop offset="0" stop-color="#F2C98A" stop-opacity=".9"/><stop offset=".45" stop-color="#B8915C" stop-opacity=".35"/><stop offset="1" stop-color="#B8915C" stop-opacity="0"/></radialGradient>
+          <radialGradient id="bloomglowm"><stop offset="0" stop-color="#F2C98A" stop-opacity=".55"/><stop offset=".45" stop-color="#C98A6A" stop-opacity=".28"/><stop offset="1" stop-color="#B8915C" stop-opacity="0"/></radialGradient>
+          <clipPath id="earthclipm"><rect width="390" height="680"/></clipPath>
+        </defs>
+        <image href="/web/earth.jpg" x="-580" y="0" width="1529" height="860" preserveAspectRatio="none" clip-path="url(#earthclipm)"/>
+        <rect width="390" height="680" fill="#0B0B0C" fill-opacity=".34"/>
+        <line x1="0" y1="320" x2="390" y2="320" stroke="#C98A8F" stroke-width="1.2" stroke-dasharray="3 6"/>
+        <path class="oth" d="M150 320 C 162 240 172 130 152 86 C 134 72 126 130 136 220 C 140 262 144 290 147 308" marker-end="url(#ahm)"/>
+        <text class="othl" x="150" y="38" text-anchor="middle">Spiritual practice ↻</text>
+        <text class="cult q" x="150" y="56" text-anchor="middle">no way up without going down</text>
+        <path class="oth" d="M150 320 C 176 312 180 226 202 212 C 222 206 230 244 216 276 C 206 300 188 314 166 320" marker-end="url(#ahm)"/>
+        <text class="othl" x="184" y="148">Coaching ↻</text>
+        <text class="cult q" x="184" y="165">another summit,</text><text class="cult q" x="184" y="181">same view</text>
+        <path class="oth" d="M150 320 C 134 356 96 376 60 368 C 34 360 34 338 56 332 C 84 324 116 323 138 321" marker-end="url(#ahm)"/>
+        <text class="othl" x="14" y="396">Therapy ↻</text>
+        <text class="cult q" x="14" y="413">endless processing</text>
+        <circle cx="150" cy="320" r="5" fill="#8f877d"/>
+        <path class="db draw d1" d="M150 320 L150 560" style="stroke-dasharray:250;stroke-dashoffset:250"/>
+        <path class="root draw d2" d="M150 580 C 146 610 136 638 122 666"/>
+        <path class="root draw d2" d="M150 580 C 156 610 170 636 194 662"/>
+        <path class="root draw d2" d="M150 580 C 149 612 147 642 152 674"/>
+        <path class="root thin draw d2" d="M139 628 C 128 634 116 634 104 642"/>
+        <path class="root thin draw d2" d="M169 628 C 182 632 194 630 208 638"/>
+        <circle cx="150" cy="574" r="34" fill="url(#seedglowm)" class="seedglow"/>
+        <path d="M150 560 C 166 560 172 578 164 588 C 158 595 142 595 136 588 C 128 578 134 560 150 560 Z" fill="#1a1211" stroke="#B8915C" stroke-width="3"/>
+        <path d="M146 564 L152 574 L146 584" fill="none" stroke="#F2C98A" stroke-width="2"/>
+        <path class="db draw d3" d="M156 562 C 220 535 286 440 290 324" style="stroke-dasharray:420;stroke-dashoffset:420"/>
+        <circle cx="305" cy="262" r="84" fill="url(#bloomglowm)" class="bl"/>
+        <image href="/web/protea-bloom.png" x="226" y="210" width="162" height="108" class="bl bloomimg"/>
+        <g class="mv m1"><circle cx="150" cy="400" r="6"/><text x="166" y="406">See</text></g>
+        <g class="mv m2"><circle cx="150" cy="470" r="6"/><text x="166" y="476">Name</text></g>
+        <g class="mv m3"><text x="122" y="588" text-anchor="end">Embrace</text><text class="alc" x="118" y="607" text-anchor="end">the seed falls</text><text class="alc" x="118" y="624" text-anchor="end">into the dark</text></g>
+        <g class="mv m4"><text x="186" y="588">Transmute</text><text class="alc" x="186" y="607">the seed cracks open</text></g>
+        <g class="mv m5"><circle cx="263" cy="447" r="6"/><text x="280" y="462">Grow</text><text x="280" y="480">through</text><circle cx="290" cy="320" r="6"/><text class="alc" x="306" y="344">reach the</text><text class="alc" x="306" y="361">other shore</text></g>
+        <text class="end" x="378" y="204" text-anchor="end" style="font-size:22px">The Bloom</text>
+        <line x1="0" y1="686" x2="390" y2="686" stroke="#3A3532"/>
+        <text x="14" y="704" class="tier">← past</text><text x="150" y="704" class="tier" text-anchor="middle">now</text><text x="376" y="704" class="tier" text-anchor="end">future →</text>
       </svg>
     </figure>
     <p class="arc-note">A seed doesn't bloom by reaching for the light. It goes into the dark soil first.</p>
@@ -622,7 +682,13 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), {rootMargin:'0px 0px -10% 0px'}) : null;
-  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  /* On phones the seed diagram is tall: start it once its top passes mid-screen, so the bloom isn't missed. */
+  const arc = document.getElementById('arcfig');
+  const late = io && matchMedia('(max-width:760px)').matches ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { arc.classList.add('in'); late.disconnect(); }
+  }), {rootMargin:'0px 0px -55% 0px'}) : null;
+  if (late) late.observe(arc);
+  document.querySelectorAll('.rv').forEach(el => { if (late && el === arc) return; io ? io.observe(el) : el.classList.add('in'); });
 }
 </script>
 </body>

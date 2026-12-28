@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wayfinders · Dark Bloom Method</title>
-<meta name="description" content="Wayfinders: a circle of friends on the soul's path. A place to tell your own story, hear the others', and belong as you are.">
+<meta name="description" content="Wayfinders: a private circle for people who practice self-navigation together and live a soul-led life, each in their own way.">
 <link rel="canonical" href="https://darkbloommethod.com/wayfinders/">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://darkbloommethod.com/wayfinders/">
 <meta property="og:title" content="Wayfinders · Dark Bloom Method">
-<meta property="og:description" content="Wayfinders: a circle of friends on the soul's path. A place to tell your own story, hear the others', and belong as you are.">
-<meta property="og:image" content="https://darkbloommethod.com/web/wayfinders-circle.jpg">
+<meta property="og:description" content="Wayfinders: a private circle for people who practice self-navigation together and live a soul-led life, each in their own way.">
+<meta property="og:image" content="https://darkbloommethod.com/web/wf-canoe.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Inter:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
 <style>
 /* VOICE: quiet, exact, in Ksenia's own lines from the map. Not coaching talk.
    IDEA: the map from the book, with one dot that says "you are here".
@@ -242,6 +242,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 </style>
 <style>
 @media (min-width:761px){.wf-h1{font-size:clamp(60px,5.8vw,84px);line-height:.95}}
+@media (max-width:760px){.wf-h1{font-size:clamp(38px,12vw,60px);line-height:.98}}
 .wf-eye i{font-style:normal}.wf-eye span{white-space:nowrap}@media (max-width:600px){.wf-eye i{display:none}.wf-eye span{display:block}}
 .pagenext{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:36px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 .pagenext a{color:var(--gold);text-decoration:none}.pagenext a:hover{color:var(--bone)}
@@ -249,14 +250,38 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 </style>
 </head>
 <style>
-.hero-bg.wf{background:url(/web/map.jpg) 60% 40%/cover no-repeat;opacity:.45}
+.hero-bg.wf{left:44%;background:url(/web/wf-canoe.jpg) 44% 60%/cover no-repeat;opacity:1}
+.hero-bg.wf::after{background:linear-gradient(90deg,var(--ink) 0%,rgba(11,11,12,.55) 28%,rgba(11,11,12,0) 60%),linear-gradient(180deg,rgba(11,11,12,0) 70%,var(--ink) 100%)}
+#why{position:relative;overflow:hidden}#why>.wrap{position:relative}
+.why-bg{position:absolute;inset:0;background:url(/web/wf-night-sail.jpg) 50% 66%/cover no-repeat}
+.why-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,15,0) 49%,rgba(8,10,15,.45) 56%),linear-gradient(180deg,var(--ink) 0%,rgba(11,11,12,.42) 14%,rgba(11,11,12,.46) 84%,var(--ink) 100%)}
+#why .col{color:#ddd9d1;text-shadow:0 1px 10px rgba(5,8,14,.85)}#why .origin{color:#c9c3b8;padding:20px 22px 14px;background:rgba(8,10,15,.62);border-color:rgba(184,145,92,.45)}#why .origin cite{color:#b5aea2}
+.band{margin:40px 0 0}.band img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 72%}
+.band+.three{margin-top:0;border-top:0}
+@media (max-width:760px){.hero-bg.wf{inset:0 0 auto;height:320px;background-position:48% 50%}.hero-bg.wf::after{background:linear-gradient(180deg,rgba(11,11,12,0) 55%,var(--ink) 100%)}.hero-bg.wf+.wrap .hero-copy{padding-top:290px}.why-bg{background-size:auto 1930px;background-position:48% 0;background-color:#0a0d14}.why-bg::after{background:linear-gradient(180deg,var(--ink) 0%,rgba(11,11,12,.42) 14%,rgba(11,11,12,.46) 84%,var(--ink) 100%)}#why .origin{margin:110px 0 0}.band img{aspect-ratio:4/3;object-position:52% 60%}}
 .circle{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
-.circle figure{margin:0}.circle img{width:100%;height:auto}
+.circle figure{margin:0}.circle.flip{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}.circle.flip figure{order:2}.belong .col{color:var(--bone)}.circle img{width:100%;height:auto}
 .belong{background:var(--wine)}.belong .quote{max-width:26ch;font-size:clamp(32px,4.4vw,58px);line-height:1.08}.belong .quote .gold{margin-top:.5em}
 .belong .lede{margin-top:28px;color:var(--bone)}
-@media (max-width:860px){.circle{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media (max-width:860px){.circle,.circle.flip{grid-template-columns:minmax(0,1fr);gap:36px}.circle.flip figure{order:0}}
+.why{grid-template-rows:auto 1fr;row-gap:44px}
+.why>.col{grid-column:2;grid-row:1/3}
+.origin{grid-column:1;grid-row:2;align-self:start;max-width:400px;padding:18px 0 14px;border-block:1px solid var(--line);font-size:14px;line-height:1.65;font-style:italic;color:var(--muted)}
+.origin h3{margin:0 0 14px;font:500 11px/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.origin p{margin:0 0 12px}
+.origin blockquote{margin:0 0 16px;font-size:18px;line-height:1.5;color:var(--ash)}
+.origin cite{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+.origin summary{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;list-style:none;font-style:normal;font-weight:500;font-size:13px;color:var(--gold)}
+.origin summary::-webkit-details-marker{display:none}
+.origin summary::before{content:"+";font-size:18px;line-height:1}
+.origin details[open] summary::before{content:"\2212"}
+.origin summary:hover{color:var(--bone)}
+.origin .less,.origin details[open] .more{display:none}.origin details[open] .less{display:inline}
+.origin details p:first-of-type{margin-top:6px}
+@media (max-width:760px){.why{grid-template-rows:none}.why>.col,.origin{grid-column:1;grid-row:auto}.origin{max-width:none;margin-inline:16px}}
 .hero-copy .when{margin:22px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.hero-copy .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-copy .acts{display:grid;grid-template-columns:1fr 1fr;width:max-content;max-width:100%;gap:12px;margin-top:34px}
+@media (max-width:760px){.hero-copy .acts{grid-template-columns:minmax(0,1fr);width:100%}}
 .formats.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}
 .fmt .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .fmt .wf-line{margin:0;padding:12px 14px;border-left:2px solid var(--gold);background:rgba(184,145,92,.08);font-size:15px;line-height:1.55;color:var(--bone)}
@@ -280,11 +305,55 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap">
     <div class="hero-copy">
       <p class="eyebrow wf-eye">Wayfinders<i> · </i><span>the Dark Bloom community</span></p>
-      <h1 class="h1 wf-h1"><span>No one can make</span><span>the crossing for you.</span><span class="gold">But you don't have to make it alone.</span></h1>
-      <p class="sub">Wayfinders is a private circle of friends on the soul's path.</p>
-      <p class="t">People walking the Dark Bloom path, each from their own place on the map. <span class="hi">Some at the edge, some deep in the dark, some already on the other shore.</span></p>
-      <div class="acts"><a class="btn" href="#join">How to join</a><a class="btn ghost" href="/map/">See the map</a></div>
+      <h1 class="h1 wf-h1"><span>Everyone finds</span><span>their own way.</span><span class="gold">We practice</span><span class="gold">together.</span></h1>
+      <p class="sub">A private circle for people who want to live a soul-led life.</p>
+      <p class="t">There is a skill that lets you live by your soul, and not by the goals and dreams that were handed to you: self-navigation. <span class="hi">Here we practice it together, with nobody ahead and nobody behind.</span></p>
+      <div class="acts"><a class="btn" href="#join">How to join</a><a class="btn ghost" href="#why">Why Wayfinders</a></div>
     </div>
+  </div>
+</section>
+
+<section class="rule-top" id="why">
+  <div class="why-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="outcome why">
+      <div>
+        <p class="eyebrow">Why Wayfinders</p>
+        <h2 class="h2">Feeling your way <span class="gold">in the dark.</span></h2>
+      </div>
+      <div class="col">
+        <p class="hi">There is a star over the horizon. It gives you the direction. Then the clouds close, and you're in the dark.</p>
+        <p>That's where wayfinding begins. You read the way with your whole body: your skin, your fingertips, the soles of your feet. Your heart is the tuning fork. It knows <i>this way</i> and <i>not this way</i>.</p>
+        <p>It starts slowly. You take a step, feel what it changed, correct, and step again. With time the steps come faster, and another kind of sight opens. You're no longer separate from the ocean, the wind, the birds. You move with confidence where others see only emptiness. You can run through a dark forest and not hit the trees.</p>
+        <p>At first the star is far away, and you look at it from the outside. Then you step into your own beam, and your heart beats at the same frequency. <span class="hi">The star and the tuning fork turn out to be one.</span></p>
+        <p>I made a map of this path so that you know there is a way, and the dark is less frightening. But the map is not the territory. Untrodden paths, open oceans and dark forests you cross by feel.</p>
+        <p class="hi">Wayfinders are people who practice this.</p>
+      </div>
+      <aside class="origin" aria-labelledby="origin-h">
+        <h3 id="origin-h">Where the word comes from</h3>
+        <blockquote>"If you can read the ocean you will never be lost."<cite>Mau Piailug, as told by his student Nainoa Thompson</cite></blockquote>
+        <p>For centuries, Polynesian navigators crossed thousands of miles of open Pacific in sailing canoes, with no charts, compass or instruments. They steered by the stars and the sun, the ocean swells, the wind, the clouds and the flight of birds.</p>
+        <details>
+          <summary><span class="more">Read the story</span><span class="less">Close</span></summary>
+          <p>By the twentieth century the art had almost disappeared in Polynesia. In 1976 the canoe Hōkūleʻa sailed from Hawaiʻi to Tahiti, more than 2,500 miles, without instruments. Her navigator was Mau Piailug, from the Micronesian island of Satawal, where the knowledge was still alive. He taught it to Nainoa Thompson, a Hawaiian, who navigated the same route in 1980.</p>
+          <p>On the blackest nights, Mau could lie down inside the hull and know the canoe's direction from the way the swells struck it. As a small child he had been put in tide pools to get to know the ocean with his body.</p>
+          <p>We borrow the word with gratitude to the people who kept it alive.</p>
+        </details>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <p class="eyebrow">What we practice</p>
+    <h2 class="h2">Self-navigation. <span class="gold">The skill of a soul-led life.</span></h2>
+    <figure class="band"><img src="/web/wf-boat.jpg" width="1659" height="948" loading="lazy" alt="Oil painting: a small wooden boat alone on a dark ocean under constellations, with a low light on the horizon."></figure>
+    <ul class="three">
+      <li><h3>Hear what's yours</h3><p>Tell your own desires from the ones you were handed: by your family, your culture, everyone who knew how you should live.</p></li>
+      <li><h3>Feel your way</h3><p>Take a step without seeing the whole road. Notice how it feels, correct, and take the next one.</p></li>
+      <li><h3>Live it your way</h3><p>Bring it into your work, your relationships and your ordinary days, in a form that fits you and nobody else.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -292,11 +361,12 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   <div class="wrap circle">
     <figure><img src="/web/wayfinders-circle.jpg" width="1086" height="1448" alt="Oil painting: seven people gathered around an old map. One points to a golden mark on it, two look up into the distance."></figure>
     <div>
-      <p class="eyebrow">Friends on the way</p>
-      <h2 class="h2">The people around you may not see <span class="gold">where you're going.</span></h2>
+      <p class="eyebrow">Side by side</p>
+      <h2 class="h2">No top, no bottom. <span class="gold">Nobody ahead, nobody behind.</span></h2>
       <div class="col">
-        <p>When you leave the paved road, the talk at the table changes. Your friends are still climbing, or wondering why you stopped.</p>
-        <p>Here you don't have to explain why the summit wasn't enough. Everyone has their own reason for being on this path. <span class="hi">You can say where you are, and someone will know the place.</span></p>
+        <p>Your way is your own, so there is nothing to compare.</p>
+        <p>The practice happens in your life, in the steps you actually take. The circle is where we talk about them. Something in another person's story may spark something in yours. Nobody plans it, and nobody pushes it on you.</p>
+        <p class="hi">We explore side by side.</p>
       </div>
     </div>
   </div>
@@ -311,9 +381,10 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <span class="lbl">Every day, among yourselves</span>
         <h3>The circle</h3>
         <ul>
-          <li><b>A private online space</b> where members talk to each other: posts, conversations, stories</li>
+          <li><b>A private online space</b> where members talk to each other: the steps they took and what came of them</li>
           <li><b>It belongs to the people in it.</b> You don't need me to start a conversation, and I don't step into every one</li>
-          <li><b>A few simple rules:</b> we don't judge, advise, teach or treat each other. What's told here stays here</li>
+          <li><b>Everyone speaks from themselves and about themselves.</b> You can say what it touched in you. No "you should", no advice, no instructions</li>
+          <li><b>What's told here stays here</b></li>
           <li><b>It opens when the first people have gathered,</b> so there's someone to talk to from day one</li>
         </ul>
       </div>
@@ -322,7 +393,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
         <h3>The call</h3>
         <ul>
           <li><b>90 minutes on Zoom</b> where you talk to me: your questions and requests, and I respond</li>
-          <li><b>About the method,</b> the place on the map where you are now, and the book while I'm writing it</li>
+          <li><b>About the method,</b> self-navigation in your own life, and the book while I'm writing it</li>
           <li><b>Ask, or just listen.</b> Nobody has to take a turn or talk about themselves. Every call is recorded for members</li>
         </ul>
       </div>
@@ -330,24 +401,30 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   </div>
 </section>
 
-<section class="rule-top">
-  <div class="wrap outcome">
+<section class="belong">
+  <div class="wrap circle flip">
+    <figure><img src="/web/mask-painting.jpg" width="1086" height="1448" loading="lazy" alt="Oil painting: a woman with a white dove on her shoulder lowers a white mask and looks straight at you."></figure>
     <div>
-      <p class="eyebrow">Your story matters</p>
-      <h2 class="h2">Not the polished version. <span class="gold">The one with the turns in it.</span></h2>
-    </div>
-    <div class="col">
-      <p>What you left. The moment you stood at the edge and didn't know if it would work. What you still can't explain.</p>
-      <p>There's a place in the circle for these stories. Tell yours in writing, when you're ready, in your own words. Nobody will fix it or grade it. Or just read the others' for as long as you like.</p>
-      <p class="hi">Someone here is standing where you once stood. Your story may be the light they walk by.</p>
+      <p class="eyebrow">Being visible</p>
+      <h2 class="h2">See each other. <span class="gold">Be seen.</span></h2>
+      <div class="col">
+        <p>You can put the mask down here. You speak about yourself, as you are today, and others do the same.</p>
+        <p class="hi">Sometimes that's all that has to happen.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="belong">
-  <div class="wrap">
-    <p class="quote">Most places let you in if you wear the costume. The price is hiding your soul. <span class="gold">Here people look at each other with seeing eyes.</span></p>
-    <p class="lede">You show yourself as you are, and you see the other as they are.</p>
+<section class="rule-top">
+  <div class="wrap circle">
+    <figure><img src="/web/rings.jpg" width="1275" height="1234" loading="lazy" alt="Oil painting: the rings of a great cut tree in a dark forest, with one small candle burning on them."></figure>
+    <div>
+      <p class="eyebrow">Your story matters</p>
+      <h2 class="h2">Tell it <span class="gold">with all its turns.</span></h2>
+      <div class="col">
+        <p>The circle has a place for stories, in writing, whenever you're ready. Nobody will fix yours or grade it. You can also just read.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -396,7 +473,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
       <details><summary>Do I have to tell my story?</summary><p>No. You can read, listen and stay quiet for as long as you like. If you do tell it, you choose what and when. Stories live in the circle in writing, not on the recorded call.</p></details>
       <details><summary>What happens if I stop being a Reader?</summary><p>Your place in the circle lasts as long as you're a Reader. If you move to Until the Book, every month you've paid counts toward it: write to <a href="mailto:ksenia@darkbloommethod.com">ksenia@darkbloommethod.com</a>.</p></details>
       <details><summary>What if I can't come to the call live?</summary><p>Every monthly call is recorded for members, so you can watch it when you can.</p></details>
-      <details><summary>Is this group therapy?</summary><p>No. Wayfinders is a circle of people on the same path, not treatment and not group therapy. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
+      <details><summary>Is this group therapy?</summary><p>No. Wayfinders is a circle of people practicing self-navigation, not treatment and not group therapy. I'm not a licensed therapist in the US, and this is not medical or mental health care. If you're in crisis, please reach out to a licensed professional, or call or text 988 in the US.</p></details>
       <details><summary>What if I want to work with you one-on-one?</summary><p>Start with a <a href="/pinpoint/">Pinpoint session</a>: 90 minutes to find where you are on the map. <a href="/work/">All the ways to work with me</a>.</p></details>
     </div>
   </div>
@@ -406,7 +483,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 <section class="close">
   <div class="close-bg" aria-hidden="true"></div>
   <div class="wrap">
-    <h2 class="h2">Find where you are. <span class="gold">Then find your people.</span></h2>
+    <h2 class="h2">Find your own way. <span class="gold">Find your people.</span></h2>
     <div class="close-ctas">
       <a class="btn" href="#join">Join Wayfinders</a>
     </div>

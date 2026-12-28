@@ -381,6 +381,13 @@ footer p{margin:0;max-width:80ch}
 @media (min-width:761px) and (max-width:1290px){.subnav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0 30px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
 .nav a.btn,.nav a.btn[aria-current="page"]{color:var(--ink)}.nav a.btn:hover,.nav a.btn:focus-visible{color:var(--ink)}
 footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
+/* painting behind the page title */
+.chapter.pagehead.art{background:var(--ink);padding-block:0}
+.art-bg{position:absolute;inset:0;background:url(/web/map-hero.jpg) 100% 45%/cover no-repeat}
+.art-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.72) 0%,rgba(11,11,12,.4) 34%,rgba(11,11,12,0) 58%),linear-gradient(180deg,rgba(11,11,12,0) 72%,var(--ink) 100%)}
+.chapter.pagehead.art .wrap{position:relative;min-height:clamp(440px,42vw,720px);align-items:center;padding-block:56px 72px}
+.chapter.pagehead.art .sub{max-width:24em;color:var(--bone)}
+@media (max-width:760px){.art-bg{background-position:66% 0;background-size:auto 500px}.art-bg::after{background:linear-gradient(180deg,rgba(11,11,12,0) 0%,rgba(11,11,12,.12) 38%,rgba(11,11,12,.62) 64%,var(--ink) 96%)}.chapter.pagehead.art .wrap{min-height:500px;align-items:end;padding-block:56px 36px}.chapter.pagehead.art .sub{max-width:none}.chapter.pagehead.art h1,.chapter.pagehead.art .sub,.chapter.pagehead.art .lab{text-shadow:0 1px 18px rgba(11,11,12,.75)}}
 </style>
 <!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
@@ -397,7 +404,8 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
   </div>
   <nav class="subnav" aria-label="Pages (mobile)"><a href="/map/" aria-current="page">The map</a><a href="/method/">The method</a><a href="https://totheothershorebook.com" target="_blank" rel="noopener">The book</a><a href="/pinpoint/">Pinpoint</a><a href="/wayfinders/">Wayfinders</a><a href="/about/">The author</a></nav>
 </header>
-<section class="chapter pagehead" aria-label="The map">
+<section class="chapter pagehead art" aria-label="The map">
+  <div class="art-bg" aria-hidden="true"></div>
   <div class="wrap rv">
     <div><p class="lab">Dark Bloom Method</p><h1 style="margin:0;font-family:var(--display);font-weight:800;font-size:clamp(48px,8vw,112px);line-height:.88;letter-spacing:-.035em;text-transform:uppercase;color:var(--bone)">The map</h1><p class="sub">Ten places, two lines. The one the world sees and the one beneath it.</p></div>
   </div>
