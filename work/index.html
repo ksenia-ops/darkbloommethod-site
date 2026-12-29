@@ -388,8 +388,9 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--m
 <script src="/consent.js" defer></script>
 <style>
 .wk-hero{position:relative;overflow:hidden;padding-block:0}
-.wk-hero .bg{position:absolute;inset:0;background:url(/web/map.jpg) 60% 50%/cover no-repeat;opacity:.5}
-.wk-hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0B0B0C 0%,rgba(11,11,12,.82) 40%,rgba(11,11,12,.25) 100%),linear-gradient(180deg,transparent 60%,#0B0B0C 100%)}
+.wk-hero .bg{position:absolute;inset:0;background:url(/web/work-crossing.jpg) 45% 50%/cover no-repeat}
+.wk-hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.8) 0%,rgba(11,11,12,.55) 45%,transparent 70%),linear-gradient(180deg,transparent 72%,#0B0B0C 100%)}
+@media (max-width:760px){.wk-hero .bg{background-size:auto 420px;background-position:69% 0}.wk-hero .bg::after{background:linear-gradient(180deg,rgba(11,11,12,.1) 0,rgba(11,11,12,.25) 240px,#0B0B0C 415px)}section.wk-hero .wrap{padding-top:270px}}
 .wk-hero .wrap{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-block:clamp(72px,9vw,120px) 0}
 section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top:0}
 .wk-hero .hello{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(25px,2.7vw,38px);line-height:1.2;letter-spacing:-.01em;color:var(--bone)}
