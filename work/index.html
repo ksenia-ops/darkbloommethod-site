@@ -415,7 +415,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
 .rung .more{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-decoration:none}.rung .more:hover{color:var(--bone)}
 .rung .fine{margin:0;font-size:13px;color:var(--muted)}
 .down{margin:22px 0 0;font-size:13px;color:var(--muted)}
-.along{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center;margin-top:88px;padding:40px;background:var(--card);border-top:3px solid var(--rose)}
+.along{display:grid;grid-template-columns:84px minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center;margin-top:88px;padding:40px;background:var(--card);border-top:3px solid var(--rose)}
 .along small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
 .along h3{margin:10px 0 14px;font-family:var(--display);font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1;text-transform:uppercase}
 .along p{margin:0;color:var(--ash);font-size:17px;line-height:1.7}
@@ -423,6 +423,9 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
 @media (max-width:1180px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:960px){.ladder{grid-template-columns:minmax(0,1fr)}.along{grid-template-columns:minmax(0,1fr);gap:24px;padding:28px 22px}}
 @media (max-width:600px){.rung{padding:26px 22px 28px}}
+.rung .sq,.along .sq{display:block;width:84px;height:84px;object-fit:cover;border:1px solid rgba(184,145,92,.45)}
+.rung .sq{margin-bottom:6px}.along .sq{align-self:start}
+@media (min-width:360px) and (max-width:1180px){.rung .sq{position:absolute;top:22px;right:22px;width:72px;height:72px;margin:0}}
 </style>
 </head>
 <body>
@@ -447,6 +450,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
   <div class="wrap">
     <ol class="ladder">
       <li class="rung rv">
+        <img class="sq" src="/web/card-map.jpg" width="240" height="240" loading="lazy" alt="">
         <span class="st">01</span>
         <small>Free</small>
         <h3>The map</h3>
@@ -455,6 +459,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
         <div class="acts"><a class="btn ghost" href="/map/#get-map">Get the map</a></div>
       </li>
       <li class="rung rv">
+        <img class="sq" src="/web/card-wayfinders.jpg" width="240" height="240" loading="lazy" alt="">
         <span class="st">02</span>
         <small>With the book</small>
         <h3>Wayfinders</h3>
@@ -465,6 +470,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
         <div class="acts"><a class="btn ghost" href="/wayfinders/#join">Join with the book</a><a class="more" href="/wayfinders/">What happens in Wayfinders →</a></div>
       </li>
       <li class="rung rv">
+        <img class="sq" src="/web/card-pinpoint.jpg" width="240" height="240" loading="lazy" alt="">
         <span class="st">03</span>
         <small>One session with me</small>
         <h3>Pinpoint</h3>
@@ -474,6 +480,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
         <div class="acts"><a class="btn" href="/pinpoint/#book">Book a Pinpoint</a><a class="more" href="/pinpoint/">What happens in a Pinpoint →</a></div>
       </li>
       <li class="rung rv">
+        <img class="sq" src="/web/card-longer.jpg" width="240" height="240" loading="lazy" alt="">
         <span class="st">04</span>
         <small>By invitation</small>
         <h3>Longer work</h3>
@@ -483,6 +490,7 @@ section.wk-offers{padding-top:clamp(28px,3vw,40px)}.wk-offers .ladder{margin-top
       </li>
     </ol>
     <div class="along rv">
+      <img class="sq" src="/web/card-book.jpg" width="240" height="240" loading="lazy" alt="">
       <div>
         <small>Written in public · alongside every step</small>
         <h3>The book: To the Other Shore</h3>
