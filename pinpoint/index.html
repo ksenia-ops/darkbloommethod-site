@@ -49,8 +49,9 @@ section{padding-block:clamp(72px,9vw,112px)}
 
 /* hero */
 .hero{position:relative;padding-block:24px 0;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url(/web/darkness.jpg) center top/cover no-repeat;opacity:.55}
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2) 0%,rgba(11,11,12,.55) 55%,var(--ink) 100%)}
+.hero-bg{position:absolute;inset:0 0 auto;height:clamp(640px,56vw,860px);background:url(/web/pinpoint-hero.jpg) 100% 45%/cover no-repeat}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.78) 0%,rgba(11,11,12,.6) 40%,rgba(11,11,12,.12) 68%,transparent 80%),linear-gradient(180deg,transparent 62%,var(--ink) 100%)}
+@media (max-width:760px){.hero-bg{height:330px;background-position:100% 50%}.hero-bg::after{background:linear-gradient(180deg,rgba(11,11,12,0) 45%,var(--ink) 100%)}.hero .hero-copy{padding-top:300px}}
 .hero .wrap{position:relative}
 .hero-copy{padding-block:clamp(40px,7vw,96px) 40px;max-width:900px}
 .h1{margin:0 0 26px;font-family:var(--display);font-weight:800;font-size:clamp(60px,9vw,136px);line-height:.9;letter-spacing:-.04em}
