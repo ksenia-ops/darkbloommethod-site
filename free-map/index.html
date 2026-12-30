@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free map of the soul's path · Dark Bloom Method</title>
+<meta name="description" content="A free map of a whole life: what you climb toward, why it stops being enough, and what comes after.">
+<link rel="canonical" href="https://darkbloommethod.com/free-map/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkbloommethod.com/free-map/">
+<meta property="og:title" content="Free map of the soul's path">
+<meta property="og:description" content="A free map of a whole life: what you climb toward, why it stops being enough, and what comes after.">
+<meta property="og:image" content="https://darkbloommethod.com/web/map.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: quiet intensity. Short lines, a pause, then the opening. Lines taken from the book page, Pinpoint and the methodology.
+   SYSTEM: same as the book landing and Pinpoint. Near-black, bone, antique gold, wine. Bricolage Grotesque 800 + Inter. */
+:root{--ink:#0B0B0C;--bone:#EDE6DA;--ash:#B4B6B5;--muted:#8f877d;--line:#3A3532;--gold:#B8915C;--wine:#4E1F27;--rose:#C98A8F;--card:rgba(28,26,25,.6);
+--display:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;--body:'Inter',Arial,sans-serif;--gut:clamp(20px,5vw,72px);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--bone);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--gold)}a:hover{color:var(--bone)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%}h1,h2,h3{text-wrap:balance}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{margin:0 0 18px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.h2{margin:0 0 22px;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.03em}
+.gold{color:var(--gold)}.hi{color:var(--bone)}
+.lede{margin:0;font-size:19px;line-height:1.65;color:var(--ash);max-width:62ch}
+section{padding-block:clamp(72px,9vw,112px)}.rule-top{border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:0 24px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s,box-shadow .4s}
+.btn:hover,.btn:focus-visible{background:var(--bone);border-color:var(--bone);color:var(--ink);box-shadow:0 0 28px 2px rgba(184,145,92,.4)}
+.btn.ghost{background:transparent;color:var(--gold)}.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--gold);color:var(--ink)}
+.col{display:flex;flex-direction:column;gap:16px;font-size:17px;line-height:1.7;color:var(--ash)}.col p{margin:0}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<style>
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ash);white-space:nowrap}
+.brand img{width:34px;height:34px}.brand b{color:var(--gold);font-weight:600}
+@media (max-width:420px){.brand{font-size:10px;letter-spacing:.14em;gap:8px}.brand img{width:28px;height:28px}}
+.mappaint{position:relative;margin:44px calc(-1 * var(--gut)) 0;aspect-ratio:1774/887;overflow:hidden;background:#0d1730}
+.mappaint img{width:100%;height:100%;object-fit:cover;transform-origin:30% 40%;}
+.mappaint::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--ink) 0%,transparent 12%,transparent 85%,var(--ink) 100%)}
+.mappaint svg{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible}
+.mappaint .mo{fill:none;stroke:#E0704F;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(0,0,0,.6))}
+.mappaint .ms{fill:none;stroke:#E8C27F;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(0,0,0,.6))}
+.mappaint .mb{fill:none;stroke:#F2CF8E;stroke-width:9;stroke-linecap:round;filter:drop-shadow(0 0 12px rgba(242,207,142,.7))}
+.mappaint .mbe{fill:none;stroke:#F2CF8E;stroke-width:3;stroke-dasharray:4 12;stroke-linecap:round;opacity:.8}
+.mappaint .mp circle{fill:#0B0B0C;stroke:#EDE6DA;stroke-width:3}
+.mappaint .mp .g{stroke:#E8C27F}.mappaint .mp .big{stroke-width:4}
+.mappaint .ml{font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:.1em;text-transform:uppercase;fill:#EDE6DA;paint-order:stroke;stroke:rgba(11,11,12,.55);stroke-width:6px}
+.mappaint .mn{font-family:var(--body);font-style:italic;font-size:26px;fill:#F0B9BC;paint-order:stroke;stroke:rgba(11,11,12,.6);stroke-width:6px}
+.mappaint .mbig{font-family:var(--display);font-weight:800;font-size:78px;letter-spacing:-.01em;text-transform:uppercase;fill:#F2CF8E;paint-order:stroke;stroke:rgba(11,11,12,.55);stroke-width:8px}
+.mappaint .mshore{font-family:var(--display);font-weight:800;font-size:64px;letter-spacing:.02em;text-transform:uppercase;fill:#EDE6DA;paint-order:stroke;stroke:rgba(11,11,12,.55);stroke-width:8px}
+.mappaint .mln{stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.6s cubic-bezier(.5,0,.2,1)}
+.mappaint.in .mln{stroke-dashoffset:0}
+.mappaint .ms.mln{transition-delay:.7s}.mappaint .mb.mln{transition-delay:1.8s}
+.form{background:rgba(11,11,12,.82);border-top:3px solid var(--gold);padding:36px 32px 30px}
+.form-body{display:flex;flex-direction:column;gap:18px}
+.form h3{margin:0;font-family:var(--display);font-weight:800;font-size:23px;line-height:1;text-transform:uppercase}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ash)}
+.fld input{background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--bone);font:inherit;font-size:17px;letter-spacing:0;text-transform:none;padding:10px 0}
+.fld input:focus{outline:none;border-color:var(--gold)}
+.fld input::placeholder{color:#7d756c}
+.consent{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:13px;line-height:1.55;color:var(--ash)}
+.consent input{accent-color:var(--gold);width:18px;height:18px;margin:2px 0 0}
+.form .btn{width:100%}
+.err{margin:0;font-size:13px;color:var(--rose);min-height:1em}
+.fine{margin:0;font-size:12px;color:var(--muted)}
+.form-done{display:flex;flex-direction:column;gap:12px;text-align:center;align-items:center}
+.form-done img{width:96px;height:96px;filter:drop-shadow(0 0 26px rgba(184,145,92,.5))}
+.form-done p{margin:0;color:var(--ash);max-width:34ch}
+.form-body[hidden],.form-done[hidden]{display:none}
+@media (max-width:860px){.getmap .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.form{padding:28px 22px 24px}}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:28px 40px;font-size:13px;color:var(--muted)}
+footer p{margin:0;max-width:80ch}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--bone)}
+
+/* Short page for links in social profiles: picture, one line, form. No menu on purpose. */
+.top{padding-block:16px}.fm{padding-block:0 56px}
+.fm .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px);align-items:center}
+.fm .mappaint{margin:0 0 30px}
+.fm h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(31px,4.6vw,64px);line-height:.98;letter-spacing:-.03em}
+.fm .say{margin:16px 0 0;font-size:clamp(16px,1.5vw,19px);line-height:1.55;color:var(--ash);max-width:52ch}
+.fm .form{background:var(--wine)}.fm .consent,.fm .fine{color:var(--bone)}.fm .fine,.fm .form-done p{color:var(--bone);opacity:.85}
+.fm .err{color:#F0B9BC}.fm .err:empty{display:none}
+.fm .consent a{color:#E8C27F}.fm .fld{color:var(--bone)}.fm .fld input{border-bottom-color:rgba(237,230,218,.45)}.fm .fld input::placeholder{color:var(--bone);opacity:.6}
+@media (max-width:860px){.fm{padding-bottom:40px}.top{padding-block:10px}.fm .grid{grid-template-columns:minmax(0,1fr);gap:22px}.fm .mappaint{margin:0 calc(-1*var(--gut)) 16px}.fm .say{margin-top:10px}.fm .form-body{gap:14px}.fm .form{padding:22px 20px}}
+/* The cookie choice sits under the page here, so it never covers the form. */
+#dbm-cc{position:static!important;margin:0 16px 24px!important}@media (min-width:600px){#dbm-cc{margin:0 auto 32px!important}}
+</style>
+<!-- Google Analytics loads only after the visitor accepts cookies (see /consent.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/web/logo-mark.png" alt=""><span><b>Dark Bloom</b> Method</span></a></div></header>
+<main class="fm">
+  <div class="wrap grid">
+    <div>
+      <figure class="mappaint rv" aria-label="Oil painting of a snow mountain and its reflection in still water, with the other shore of red proteas on the right. Drawn over it: the outer path climbs from the Threshold to the Summit and falls to the Darkness; the soul's path drops from the Threshold to its lowest point in the reflection, right under the Summit, and rises to the Darkness, where the two lines meet and rise together into Bloom on the other shore."><img src="/web/map.jpg" alt="">
+      <svg viewBox="0 0 1774 887" aria-hidden="true">
+        <polyline class="mo mln" points="140,503 410,182 1010,503"/>
+        <polyline class="ms mln" points="140,503 410,815 1010,503"/>
+        <path class="mb mln" d="M1010 503 C 1150 482 1250 458 1360 422 C 1470 386 1555 340 1640 288"/>
+        <path class="mbe" d="M1640 288 C 1670 240 1690 195 1705 150"/>
+        <g class="mp"><circle cx="140" cy="503" r="11"/><circle cx="410" cy="182" r="11"/><circle class="g" cx="410" cy="815" r="11"/><circle class="g big" cx="1010" cy="503" r="15"/></g>
+        <text class="ml" x="140" y="552" text-anchor="middle">The Threshold</text>
+        <text class="ml" x="410" y="150" text-anchor="middle">The Summit</text>
+        <text class="mn" x="440" y="828">the soul's lowest point</text>
+        <text class="ml" x="1010" y="556" text-anchor="middle">The Darkness</text>
+        <text class="mn" x="1010" y="590" text-anchor="middle">the lines meet</text>
+        <text class="mbig" x="1080" y="318">The Bloom</text>
+        <text class="mshore" x="1745" y="700" text-anchor="end">The Other Shore</text>
+      </svg></figure>
+      <h1>The map of <span class="gold">the soul's path</span></h1>
+      <p class="say">A map of a whole life: what you climb toward, why it stops being enough, and what comes after. Free, as a PDF to keep.</p>
+    </div>
+    <form class="form" id="map-form" novalidate>
+      <div class="form-body" id="form-body">
+        <h3>Send me the map</h3>
+        <label class="fld" for="f-name">First name<input id="f-name" type="text" name="name" placeholder="Your name" autocomplete="given-name"></label>
+        <label class="fld" for="f-email">Email<input id="f-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" required><span>I agree to receive emails from Ksenia Pletner about the Dark Bloom Method, the book and working with her, starting with the map. I can unsubscribe at any time. <a data-link="privacy" href="/privacy/">Privacy Policy</a></span></label>
+        <p class="err" id="f-err" aria-live="polite"></p>
+        <button class="btn" type="submit">Send me the map</button>
+        <p class="fine">No spam. Letters only when there's something worth sending.</p>
+      </div>
+      <div class="form-done" id="form-done" hidden>
+        <img src="/web/logo-mark.png" alt="">
+        <h3 id="done-title" tabindex="-1">The map is on its way</h3>
+        <p>Thank you<span id="done-name"></span>. Check your inbox for an email from To the Other Shore and tap <b>Confirm signup</b>. The map of the soul's path will come right after.</p>
+      </div>
+    </form>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kseniia Pletner · Dark Bloom Method · ksenia@darkbloommethod.com</span>
+    <p>Dark Bloom Method is not therapy, counseling or medical care, and does not diagnose or treat any condition.</p>
+    <nav class="legal" aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="#cookie-settings" data-cookie-settings>Cookie settings</a></nav>
+  </div>
+</footer>
+<script>
+{
+  /* ===== Links to the other pages: paste URLs here ===== */
+  const LINKS = { pinpoint:'/pinpoint/', book:'https://totheothershorebook.com', privacy:'https://darkbloommethod.com/privacy/' };
+  /* Empty = the button scrolls to the contact line for now. */
+  document.querySelectorAll('[data-link]').forEach(a => {
+    const u = LINKS[a.dataset.link];
+    if (u) { a.href = u; }
+  });
+
+
+
+  /* ===== Map signup: the same list as the book (Ghost at totheothershorebook.com).
+     The visitor gets Ghost's confirm-signup email, then the map in the welcome email.
+     It sends only from darkbloommethod.com; in a preview it just shows the thank-you note. ===== */
+  const GHOST = 'https://totheothershorebook.com';
+  const LIVE = /(^|\.)darkbloommethod\.com$/.test(location.hostname);
+  const form = document.getElementById('map-form'), err = document.getElementById('f-err');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = form.elements.email, consent = form.elements.consent;
+    if (!email.value.trim() || !email.checkValidity()) { err.textContent = 'Enter an email address like name@example.com.'; email.focus(); return; }
+    if (!consent.checked) { err.textContent = 'Tick the box to agree to receive the newsletter.'; consent.focus(); return; }
+    err.textContent = '';
+    const name = form.elements.name.value.trim();
+    const btn = form.querySelector('button[type=submit]'); btn.disabled = true;
+    if (LIVE) {
+      try {
+        let integrityToken;
+        try { const t = await fetch(GHOST + '/members/api/integrity-token/'); if (t.ok) integrityToken = await t.text(); } catch (x) {}
+        const body = { email: email.value.trim(), emailType: 'signup', labels: ['Dark Bloom Method site'] };
+        if (name) body.name = name;
+        if (integrityToken) body.integrityToken = integrityToken;
+        const r = await fetch(GHOST + '/members/api/send-magic-link/', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(body) });
+        if (!r.ok) throw 0;
+      } catch (x) {
+        btn.disabled = false;
+        err.textContent = 'Something went wrong. Please try again, or get the map at ';
+        const a = document.createElement('a'); a.href = GHOST; a.textContent = 'totheothershorebook.com'; err.append(a, '.');
+        return;
+      }
+    }
+    document.getElementById('done-name').textContent = name ? ', ' + name : '';
+    document.getElementById('form-body').hidden = true;
+    document.getElementById('form-done').hidden = false;
+    document.getElementById('done-title').focus({ preventScroll:true });
+  });
+
+
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {rootMargin:'0px 0px -10% 0px'}) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+}
+</script>
+</body>
+</html>
